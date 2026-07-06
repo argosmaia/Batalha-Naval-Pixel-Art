@@ -1,0 +1,73 @@
+[package]
+name = "battle_naval"
+version = "0.1.0"
+edition = "2021"
+authors = ["Batalha Naval Project"]
+description = "Classic Battleship game in pure Rust – no game engine"
+readme = "README.md"
+license = "MIT"
+
+[[bin]]
+name = "battle_naval"
+path = "src/main.rs"
+
+[lib]
+name = "battle_naval"
+path = "src/lib.rs"
+
+[dependencies]
+# Window & Rendering
+winit = "0.30"
+pixels = "0.13"
+
+# Audio
+rodio = { version = "0.17", default-features = false, features = ["wav", "mp3", "vorbis"] }
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Persistence
+rusqlite = { version = "0.31", features = ["bundled"] }
+
+# Password hashing
+argon2 = "0.5"
+
+# Randomness
+rand = "0.8"
+
+# Logging
+log = "0.4"
+env_logger = "0.11"
+
+# Error handling
+thiserror = "1"
+anyhow = "1"
+
+# UUIDs
+uuid = { version = "1", features = ["v4", "serde"] }
+
+# Time
+chrono = { version = "0.4", features = ["serde"] }
+
+# Image loading
+image = "0.24"
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[[bench]]
+name = "ai_benchmark"
+harness = false
+
+[[bench]]
+name = "monte_carlo_benchmark"
+harness = false
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+
+[profile.dev]
+opt-level = 1
