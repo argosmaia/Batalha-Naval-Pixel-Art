@@ -1,0 +1,122 @@
+{
+  "asset": "radar_naval",
+  "version": "1.0.0",
+  "description": "Animação de radar naval 1x1 top-down em pixel art, com antena girando 360 graus, feixe verde e ecos cosméticos.",
+  "source": "generated_frames",
+  "format": "separate_png_sequence",
+  "frame_count": 28,
+  "recommended_fps": 28,
+  "loop": true,
+  "frame_size_px": {
+    "width": 96,
+    "height": 96
+  },
+  "tile_footprint_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "pivot_px": {
+    "x": 48,
+    "y": 48
+  },
+  "anchor": "center",
+  "background": "transparent",
+  "perspective": "top_down",
+  "order": [
+    "radar_naval_01.png",
+    "radar_naval_02.png",
+    "radar_naval_03.png",
+    "radar_naval_04.png",
+    "radar_naval_05.png",
+    "radar_naval_06.png",
+    "radar_naval_07.png",
+    "radar_naval_08.png",
+    "radar_naval_09.png",
+    "radar_naval_10.png",
+    "radar_naval_11.png",
+    "radar_naval_12.png",
+    "radar_naval_13.png",
+    "radar_naval_14.png",
+    "radar_naval_15.png",
+    "radar_naval_16.png",
+    "radar_naval_17.png",
+    "radar_naval_18.png",
+    "radar_naval_19.png",
+    "radar_naval_20.png",
+    "radar_naval_21.png",
+    "radar_naval_22.png",
+    "radar_naval_23.png",
+    "radar_naval_24.png",
+    "radar_naval_25.png",
+    "radar_naval_26.png",
+    "radar_naval_27.png",
+    "radar_naval_28.png"
+  ],
+  "preview_spritesheet": "preview/radar_naval_spritesheet_horizontal.png",
+  "animation": {
+    "name": "scan_360_loop",
+    "type": "looping_sequence",
+    "first_frame": "radar_naval_01.png",
+    "last_frame": "radar_naval_28.png",
+    "duration_seconds": 1.0,
+    "interpolation": "none_pixel_perfect",
+    "frame_hold": 1,
+    "rotation_direction": "clockwise",
+    "restart_behavior": "seamless_loop"
+  },
+  "gameplay": {
+    "effect_type": "radar_scan",
+    "logic_is_source_of_truth": true,
+    "visual_blips_are_cosmetic": true,
+    "does_not_reveal_ship_shape": true,
+    "does_not_reveal_exact_ship_cells": true,
+    "detection_area_cells": {
+      "mode": "square",
+      "width": 4,
+      "height": 4,
+      "centered_on_radar_cell": true,
+      "clamp_to_board_bounds": true,
+      "include_hidden_ships": true
+    },
+    "suggested_result_contract": {
+      "no_contact": {
+        "show_blips": false,
+        "message_key": "radar.no_contact"
+      },
+      "contact_found": {
+        "show_blips": true,
+        "message_key": "radar.contact_found",
+        "return_only": [
+          "contact_count",
+          "scan_area"
+        ],
+        "never_return_to_ui": [
+          "ship_id",
+          "ship_type",
+          "ship_cells",
+          "exact_position",
+          "orientation"
+        ]
+      }
+    }
+  },
+  "interpreter_instructions": [
+    "Carregar os arquivos em 'order' na sequência exata informada.",
+    "Renderizar cada frame com tamanho lógico de 1 casa do tabuleiro.",
+    "Usar o pivô 'pivot_px' como centro visual da célula.",
+    "Tocar a animação em 'recommended_fps' e repetir enquanto o radar estiver ativo.",
+    "Não interpolar, suavizar, redimensionar com blur ou aplicar antialiasing; usar nearest-neighbor/pixel-perfect.",
+    "A animação é visual. A detecção real deve ser calculada pelo módulo de regras do jogo.",
+    "Ao ativar o radar, consultar a área 4x4 centralizada na célula do radar, respeitando limites do tabuleiro.",
+    "Se houver uma ou mais embarcações ocultas na área, exibir apenas ecos genéricos; não revelar navio, orientação nem célula exata.",
+    "Se não houver contato, pode tocar a mesma animação sem destacar ecos ou apenas ignorar o resultado visual de eco.",
+    "Manter todos os frames no mesmo alinhamento; não aplicar offsets por frame."
+  ],
+  "rust_loader_hint": {
+    "atlas_mode": "none",
+    "load_mode": "individual_textures_or_runtime_atlas",
+    "texture_filter": "Nearest",
+    "frame_timer_seconds": 0.035714,
+    "frame_index_formula": "((elapsed_seconds / frame_timer_seconds) as usize) % frame_count"
+  }
+}
