@@ -1,0 +1,425 @@
+{
+  "schema": "batalha_naval.effect_manifest.v1",
+  "asset": "bomba_especial",
+  "asset_type": "special_weapon_effect",
+  "source": "a_sprite_sheet_of_30_frames_in_a_single_horizontal.png",
+  "description": "Animação frame-by-frame de bomba especial para batalha naval. O jogo deve carregar os PNGs em ordem, tocar uma vez e disparar eventos de gameplay em frames específicos.",
+  "frame_count": 30,
+  "recommended_fps": 30,
+  "frame_duration_ms": 33.333,
+  "total_duration_ms": 999.99,
+  "frame_size_px": {
+    "width": 52,
+    "height": 1024
+  },
+  "files": {
+    "base_path": "assets/effects/bomba_especial/",
+    "naming_pattern": "bomba_especial_{frame:02}.png",
+    "order": [
+      "bomba_especial_01.png",
+      "bomba_especial_02.png",
+      "bomba_especial_03.png",
+      "bomba_especial_04.png",
+      "bomba_especial_05.png",
+      "bomba_especial_06.png",
+      "bomba_especial_07.png",
+      "bomba_especial_08.png",
+      "bomba_especial_09.png",
+      "bomba_especial_10.png",
+      "bomba_especial_11.png",
+      "bomba_especial_12.png",
+      "bomba_especial_13.png",
+      "bomba_especial_14.png",
+      "bomba_especial_15.png",
+      "bomba_especial_16.png",
+      "bomba_especial_17.png",
+      "bomba_especial_18.png",
+      "bomba_especial_19.png",
+      "bomba_especial_20.png",
+      "bomba_especial_21.png",
+      "bomba_especial_22.png",
+      "bomba_especial_23.png",
+      "bomba_especial_24.png",
+      "bomba_especial_25.png",
+      "bomba_especial_26.png",
+      "bomba_especial_27.png",
+      "bomba_especial_28.png",
+      "bomba_especial_29.png",
+      "bomba_especial_30.png"
+    ]
+  },
+  "playback": {
+    "loop": false,
+    "play_once": true,
+    "destroy_instance_when_finished": true,
+    "start_frame_index": 0,
+    "end_frame_index": 29,
+    "time_scale": 1.0,
+    "pause_gameplay_during_effect": true,
+    "allow_input_during_effect": false
+  },
+  "render": {
+    "background": "transparent",
+    "perspective": "top_down",
+    "anchor": "center",
+    "align_to": "target_cell_center",
+    "z_layer": "effects_foreground",
+    "blend_mode": "alpha",
+    "pixel_perfect": true,
+    "filtering": "nearest_neighbor",
+    "recommended_area_coverage_cells": {
+      "width": 4,
+      "height": 4
+    },
+    "scale_policy": {
+      "mode": "cover_affected_area",
+      "preserve_aspect_ratio": true
+    }
+  },
+  "gameplay": {
+    "effect_kind": "area_reveal_and_damage",
+    "target": {
+      "type": "board_cell",
+      "origin": "selected_cell",
+      "area_shape": "square",
+      "area_width_cells": 4,
+      "area_height_cells": 4,
+      "center_area_on_origin": true,
+      "clip_area_to_board_limits": true
+    },
+    "reveal": {
+      "enabled": true,
+      "when_event": "reveal_area",
+      "reveal_cells": true,
+      "reveal_hidden_ships": true,
+      "visibility_result": "permanent"
+    },
+    "damage": {
+      "enabled": true,
+      "when_event": "apply_damage",
+      "mode": "damage_all_ship_segments_inside_area",
+      "empty_cells_result": "mark_as_miss_or_destroyed_water",
+      "ship_cells_result": "mark_as_hit",
+      "can_sink_multiple_ships": true
+    },
+    "terrain_trace": {
+      "enabled": true,
+      "when_event": "mark_terrain_trace",
+      "state": "temporary_destroyed_area",
+      "duration_ms": 1200,
+      "fade_out": true,
+      "blocks_placement": false,
+      "blocks_shots": false
+    }
+  },
+  "timeline": [
+    {
+      "frame_index": 0,
+      "frame_number": 1,
+      "time_ms": 0,
+      "event": "spawn_effect",
+      "run_once": true,
+      "instruction": "Criar a instância visual da bomba no centro da célula alvo. Não alterar o tabuleiro ainda."
+    },
+    {
+      "frame_index": 5,
+      "frame_number": 6,
+      "time_ms": 166.665,
+      "event": "impact_started",
+      "run_once": true,
+      "instruction": "Iniciar impacto visual, brilho local e som curto de queda/impacto."
+    },
+    {
+      "frame_index": 7,
+      "frame_number": 8,
+      "time_ms": 233.331,
+      "event": "peak_flash",
+      "run_once": true,
+      "instruction": "Aplicar clarão máximo, iniciar tremor de câmera e tocar o som principal da explosão."
+    },
+    {
+      "frame_index": 9,
+      "frame_number": 10,
+      "time_ms": 299.997,
+      "event": "reveal_area",
+      "run_once": true,
+      "instruction": "Revelar completamente todas as células dentro da área 4x4 afetada, incluindo partes de navios escondidas."
+    },
+    {
+      "frame_index": 10,
+      "frame_number": 11,
+      "time_ms": 333.33,
+      "event": "apply_damage",
+      "run_once": true,
+      "instruction": "Aplicar dano em todos os segmentos de embarcação dentro da área afetada. Células vazias devem ser marcadas como água destruída ou erro revelado."
+    },
+    {
+      "frame_index": 12,
+      "frame_number": 13,
+      "time_ms": 399.996,
+      "event": "mark_terrain_trace",
+      "run_once": true,
+      "instruction": "Criar rastro visual temporário de destruição no tabuleiro para indicar a região atingida."
+    },
+    {
+      "frame_index": 16,
+      "frame_number": 17,
+      "time_ms": 533.328,
+      "event": "shockwave_finished",
+      "run_once": true,
+      "instruction": "Encerrar onda de choque. Manter fumaça, partículas e cogumelo visual."
+    },
+    {
+      "frame_index": 24,
+      "frame_number": 25,
+      "time_ms": 799.992,
+      "event": "start_fade",
+      "run_once": true,
+      "instruction": "Reduzir brilho, partículas e tremor. Preparar remoção do efeito."
+    },
+    {
+      "frame_index": 29,
+      "frame_number": 30,
+      "time_ms": 966.657,
+      "event": "finish_effect",
+      "run_once": true,
+      "instruction": "Finalizar animação, remover instância visual, liberar input e avançar o turno."
+    }
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "number": 1,
+      "file": "bomba_especial_01.png",
+      "duration_ms": 33.333,
+      "phase": "bomb_descent"
+    },
+    {
+      "index": 1,
+      "number": 2,
+      "file": "bomba_especial_02.png",
+      "duration_ms": 33.333,
+      "phase": "bomb_descent"
+    },
+    {
+      "index": 2,
+      "number": 3,
+      "file": "bomba_especial_03.png",
+      "duration_ms": 33.333,
+      "phase": "bomb_descent"
+    },
+    {
+      "index": 3,
+      "number": 4,
+      "file": "bomba_especial_04.png",
+      "duration_ms": 33.333,
+      "phase": "bomb_descent"
+    },
+    {
+      "index": 4,
+      "number": 5,
+      "file": "bomba_especial_05.png",
+      "duration_ms": 33.333,
+      "phase": "bomb_descent"
+    },
+    {
+      "index": 5,
+      "number": 6,
+      "file": "bomba_especial_06.png",
+      "duration_ms": 33.333,
+      "phase": "impact_flash"
+    },
+    {
+      "index": 6,
+      "number": 7,
+      "file": "bomba_especial_07.png",
+      "duration_ms": 33.333,
+      "phase": "impact_flash"
+    },
+    {
+      "index": 7,
+      "number": 8,
+      "file": "bomba_especial_08.png",
+      "duration_ms": 33.333,
+      "phase": "impact_flash"
+    },
+    {
+      "index": 8,
+      "number": 9,
+      "file": "bomba_especial_09.png",
+      "duration_ms": 33.333,
+      "phase": "shockwave_expansion"
+    },
+    {
+      "index": 9,
+      "number": 10,
+      "file": "bomba_especial_10.png",
+      "duration_ms": 33.333,
+      "phase": "shockwave_expansion"
+    },
+    {
+      "index": 10,
+      "number": 11,
+      "file": "bomba_especial_11.png",
+      "duration_ms": 33.333,
+      "phase": "shockwave_expansion"
+    },
+    {
+      "index": 11,
+      "number": 12,
+      "file": "bomba_especial_12.png",
+      "duration_ms": 33.333,
+      "phase": "shockwave_expansion"
+    },
+    {
+      "index": 12,
+      "number": 13,
+      "file": "bomba_especial_13.png",
+      "duration_ms": 33.333,
+      "phase": "shockwave_expansion"
+    },
+    {
+      "index": 13,
+      "number": 14,
+      "file": "bomba_especial_14.png",
+      "duration_ms": 33.333,
+      "phase": "shockwave_expansion"
+    },
+    {
+      "index": 14,
+      "number": 15,
+      "file": "bomba_especial_15.png",
+      "duration_ms": 33.333,
+      "phase": "shockwave_expansion"
+    },
+    {
+      "index": 15,
+      "number": 16,
+      "file": "bomba_especial_16.png",
+      "duration_ms": 33.333,
+      "phase": "mushroom_cloud"
+    },
+    {
+      "index": 16,
+      "number": 17,
+      "file": "bomba_especial_17.png",
+      "duration_ms": 33.333,
+      "phase": "mushroom_cloud"
+    },
+    {
+      "index": 17,
+      "number": 18,
+      "file": "bomba_especial_18.png",
+      "duration_ms": 33.333,
+      "phase": "mushroom_cloud"
+    },
+    {
+      "index": 18,
+      "number": 19,
+      "file": "bomba_especial_19.png",
+      "duration_ms": 33.333,
+      "phase": "mushroom_cloud"
+    },
+    {
+      "index": 19,
+      "number": 20,
+      "file": "bomba_especial_20.png",
+      "duration_ms": 33.333,
+      "phase": "mushroom_cloud"
+    },
+    {
+      "index": 20,
+      "number": 21,
+      "file": "bomba_especial_21.png",
+      "duration_ms": 33.333,
+      "phase": "mushroom_cloud"
+    },
+    {
+      "index": 21,
+      "number": 22,
+      "file": "bomba_especial_22.png",
+      "duration_ms": 33.333,
+      "phase": "mushroom_cloud"
+    },
+    {
+      "index": 22,
+      "number": 23,
+      "file": "bomba_especial_23.png",
+      "duration_ms": 33.333,
+      "phase": "mushroom_cloud"
+    },
+    {
+      "index": 23,
+      "number": 24,
+      "file": "bomba_especial_24.png",
+      "duration_ms": 33.333,
+      "phase": "mushroom_cloud"
+    },
+    {
+      "index": 24,
+      "number": 25,
+      "file": "bomba_especial_25.png",
+      "duration_ms": 33.333,
+      "phase": "smoke_and_afterglow"
+    },
+    {
+      "index": 25,
+      "number": 26,
+      "file": "bomba_especial_26.png",
+      "duration_ms": 33.333,
+      "phase": "smoke_and_afterglow"
+    },
+    {
+      "index": 26,
+      "number": 27,
+      "file": "bomba_especial_27.png",
+      "duration_ms": 33.333,
+      "phase": "smoke_and_afterglow"
+    },
+    {
+      "index": 27,
+      "number": 28,
+      "file": "bomba_especial_28.png",
+      "duration_ms": 33.333,
+      "phase": "smoke_and_afterglow"
+    },
+    {
+      "index": 28,
+      "number": 29,
+      "file": "bomba_especial_29.png",
+      "duration_ms": 33.333,
+      "phase": "smoke_and_afterglow"
+    },
+    {
+      "index": 29,
+      "number": 30,
+      "file": "bomba_especial_30.png",
+      "duration_ms": 33.333,
+      "phase": "smoke_and_afterglow"
+    }
+  ],
+  "interpreter": {
+    "state_required_per_instance": [
+      "elapsed_ms",
+      "current_frame_index",
+      "target_cell",
+      "affected_cells",
+      "events_already_fired",
+      "finished"
+    ],
+    "algorithm": [
+      "Ao criar o efeito, calcule affected_cells a partir de target_cell e da área configurada.",
+      "A cada update, some delta_time_ms * time_scale em elapsed_ms.",
+      "Calcule current_frame_index = floor(elapsed_ms / frame_duration_ms).",
+      "Renderize o PNG de files.order[current_frame_index] no centro da célula alvo.",
+      "Para cada item em timeline, dispare o evento uma única vez quando current_frame_index >= frame_index.",
+      "Quando current_frame_index passar de end_frame_index e loop for false, marque finished = true e destrua a instância."
+    ],
+    "important_notes": [
+      "Eventos de gameplay não devem depender do FPS real da máquina; use delta_time.",
+      "Eventos com run_once=true devem ser guardados em events_already_fired.",
+      "A UI não deve decidir dano ou revelação; ela apenas renderiza. A regra deve ficar na camada de jogo/domínio.",
+      "O manifest descreve quando pedir uma ação. O validador de regras do tabuleiro ainda decide o resultado final."
+    ]
+  }
+}
