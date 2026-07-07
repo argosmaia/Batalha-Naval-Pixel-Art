@@ -1,0 +1,92 @@
+{
+  "id": "navio_tanque_vertical",
+  "display_name": "Navio-Tanque Vertical Top-Down Corrigido",
+  "ship_type": "tank_ship",
+  "orientation": "vertical",
+  "render_style": "top_down_pixel_art",
+  "asset_size_px": {
+    "width": 256,
+    "height": 1024
+  },
+  "grid_size": {
+    "cols": 1,
+    "rows": 4
+  },
+  "cell_size_px": {
+    "width": 256,
+    "height": 256
+  },
+  "important_note": "Sprite vertical top-down: proa/frente no topo e popa/traseira na base. Os ids das casas foram preservados do navio horizontal: casa_1=popa, casa_4=proa.",
+  "cell_order_visual_top_to_bottom": [
+    {
+      "index": 4,
+      "position": {
+        "col": 0,
+        "row": 0
+      },
+      "section": "bow",
+      "label": "proa / frente do navio"
+    },
+    {
+      "index": 3,
+      "position": {
+        "col": 0,
+        "row": 1
+      },
+      "section": "cargo_module_2",
+      "label": "segundo módulo central de carga/tanque"
+    },
+    {
+      "index": 2,
+      "position": {
+        "col": 0,
+        "row": 2
+      },
+      "section": "cargo_module_1",
+      "label": "primeiro módulo central de carga/tanque"
+    },
+    {
+      "index": 1,
+      "position": {
+        "col": 0,
+        "row": 3
+      },
+      "section": "stern",
+      "label": "popa / cabine / chaminé / superestrutura"
+    }
+  ],
+  "base": {
+    "path": "base/navio_tanque_vertical_base.png"
+  },
+  "animations": {
+    "reveal": {
+      "fps": 16,
+      "loop": false,
+      "frames": 16,
+      "path_pattern": "reveal/navio_tanque_vertical_reveal_{frame:03}.png"
+    },
+    "hit": {
+      "fps": 24,
+      "loop": false,
+      "frames": 12,
+      "sections": {
+        "1": "hit/casa_1/navio_tanque_vertical_hit_casa_1_{frame:03}.png",
+        "2": "hit/casa_2/navio_tanque_vertical_hit_casa_2_{frame:03}.png",
+        "3": "hit/casa_3/navio_tanque_vertical_hit_casa_3_{frame:03}.png",
+        "4": "hit/casa_4/navio_tanque_vertical_hit_casa_4_{frame:03}.png"
+      }
+    },
+    "sink": {
+      "fps": 18,
+      "loop": false,
+      "frames": 18,
+      "path_pattern": "sink/navio_tanque_vertical_sink_{frame:03}.png"
+    }
+  },
+  "damage_overlays": {
+    "1": "damage/navio_tanque_vertical_damage_casa_1.png",
+    "2": "damage/navio_tanque_vertical_damage_casa_2.png",
+    "3": "damage/navio_tanque_vertical_damage_casa_3.png",
+    "4": "damage/navio_tanque_vertical_damage_casa_4.png"
+  }
+}

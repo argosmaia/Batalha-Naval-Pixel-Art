@@ -1,0 +1,185 @@
+{
+  "id": "cargueiro_horizontal",
+  "display_name": "Cargueiro Horizontal",
+  "ship_type": "cargo_ship",
+  "orientation": "horizontal",
+  "grid_size": {
+    "cols": 4,
+    "rows": 1
+  },
+  "cell_size_px": {
+    "width": 256,
+    "height": 256
+  },
+  "image_size_px": {
+    "width": 1024,
+    "height": 256
+  },
+  "cell_order": [
+    {
+      "index": 1,
+      "position": {
+        "col": 0,
+        "row": 0
+      },
+      "section": "stern",
+      "label": "popa / cabine / torre / superestrutura"
+    },
+    {
+      "index": 2,
+      "position": {
+        "col": 1,
+        "row": 0
+      },
+      "section": "cargo_module_1",
+      "label": "primeiro módulo central de carga"
+    },
+    {
+      "index": 3,
+      "position": {
+        "col": 2,
+        "row": 0
+      },
+      "section": "cargo_module_2",
+      "label": "segundo módulo central de carga"
+    },
+    {
+      "index": 4,
+      "position": {
+        "col": 3,
+        "row": 0
+      },
+      "section": "bow",
+      "label": "proa / frente"
+    }
+  ],
+  "base": {
+    "path": "base/cargueiro_base.png"
+  },
+  "animations": {
+    "reveal": {
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        "reveal/cargueiro_reveal_001.png",
+        "reveal/cargueiro_reveal_002.png",
+        "reveal/cargueiro_reveal_003.png",
+        "reveal/cargueiro_reveal_004.png",
+        "reveal/cargueiro_reveal_005.png",
+        "reveal/cargueiro_reveal_006.png",
+        "reveal/cargueiro_reveal_007.png",
+        "reveal/cargueiro_reveal_008.png",
+        "reveal/cargueiro_reveal_009.png",
+        "reveal/cargueiro_reveal_010.png",
+        "reveal/cargueiro_reveal_011.png",
+        "reveal/cargueiro_reveal_012.png",
+        "reveal/cargueiro_reveal_013.png",
+        "reveal/cargueiro_reveal_014.png",
+        "reveal/cargueiro_reveal_015.png",
+        "reveal/cargueiro_reveal_016.png"
+      ]
+    },
+    "hit": {
+      "fps": 24,
+      "loop": false,
+      "sections": {
+        "1": [
+          "hit/casa_1/cargueiro_hit_casa_1_001.png",
+          "hit/casa_1/cargueiro_hit_casa_1_002.png",
+          "hit/casa_1/cargueiro_hit_casa_1_003.png",
+          "hit/casa_1/cargueiro_hit_casa_1_004.png",
+          "hit/casa_1/cargueiro_hit_casa_1_005.png",
+          "hit/casa_1/cargueiro_hit_casa_1_006.png",
+          "hit/casa_1/cargueiro_hit_casa_1_007.png",
+          "hit/casa_1/cargueiro_hit_casa_1_008.png",
+          "hit/casa_1/cargueiro_hit_casa_1_009.png",
+          "hit/casa_1/cargueiro_hit_casa_1_010.png",
+          "hit/casa_1/cargueiro_hit_casa_1_011.png",
+          "hit/casa_1/cargueiro_hit_casa_1_012.png"
+        ],
+        "2": [
+          "hit/casa_2/cargueiro_hit_casa_2_001.png",
+          "hit/casa_2/cargueiro_hit_casa_2_002.png",
+          "hit/casa_2/cargueiro_hit_casa_2_003.png",
+          "hit/casa_2/cargueiro_hit_casa_2_004.png",
+          "hit/casa_2/cargueiro_hit_casa_2_005.png",
+          "hit/casa_2/cargueiro_hit_casa_2_006.png",
+          "hit/casa_2/cargueiro_hit_casa_2_007.png",
+          "hit/casa_2/cargueiro_hit_casa_2_008.png",
+          "hit/casa_2/cargueiro_hit_casa_2_009.png",
+          "hit/casa_2/cargueiro_hit_casa_2_010.png",
+          "hit/casa_2/cargueiro_hit_casa_2_011.png",
+          "hit/casa_2/cargueiro_hit_casa_2_012.png"
+        ],
+        "3": [
+          "hit/casa_3/cargueiro_hit_casa_3_001.png",
+          "hit/casa_3/cargueiro_hit_casa_3_002.png",
+          "hit/casa_3/cargueiro_hit_casa_3_003.png",
+          "hit/casa_3/cargueiro_hit_casa_3_004.png",
+          "hit/casa_3/cargueiro_hit_casa_3_005.png",
+          "hit/casa_3/cargueiro_hit_casa_3_006.png",
+          "hit/casa_3/cargueiro_hit_casa_3_007.png",
+          "hit/casa_3/cargueiro_hit_casa_3_008.png",
+          "hit/casa_3/cargueiro_hit_casa_3_009.png",
+          "hit/casa_3/cargueiro_hit_casa_3_010.png",
+          "hit/casa_3/cargueiro_hit_casa_3_011.png",
+          "hit/casa_3/cargueiro_hit_casa_3_012.png"
+        ],
+        "4": [
+          "hit/casa_4/cargueiro_hit_casa_4_001.png",
+          "hit/casa_4/cargueiro_hit_casa_4_002.png",
+          "hit/casa_4/cargueiro_hit_casa_4_003.png",
+          "hit/casa_4/cargueiro_hit_casa_4_004.png",
+          "hit/casa_4/cargueiro_hit_casa_4_005.png",
+          "hit/casa_4/cargueiro_hit_casa_4_006.png",
+          "hit/casa_4/cargueiro_hit_casa_4_007.png",
+          "hit/casa_4/cargueiro_hit_casa_4_008.png",
+          "hit/casa_4/cargueiro_hit_casa_4_009.png",
+          "hit/casa_4/cargueiro_hit_casa_4_010.png",
+          "hit/casa_4/cargueiro_hit_casa_4_011.png",
+          "hit/casa_4/cargueiro_hit_casa_4_012.png"
+        ]
+      }
+    },
+    "sink": {
+      "fps": 18,
+      "loop": false,
+      "frames": [
+        "sink/cargueiro_sink_001.png",
+        "sink/cargueiro_sink_002.png",
+        "sink/cargueiro_sink_003.png",
+        "sink/cargueiro_sink_004.png",
+        "sink/cargueiro_sink_005.png",
+        "sink/cargueiro_sink_006.png",
+        "sink/cargueiro_sink_007.png",
+        "sink/cargueiro_sink_008.png",
+        "sink/cargueiro_sink_009.png",
+        "sink/cargueiro_sink_010.png",
+        "sink/cargueiro_sink_011.png",
+        "sink/cargueiro_sink_012.png",
+        "sink/cargueiro_sink_013.png",
+        "sink/cargueiro_sink_014.png",
+        "sink/cargueiro_sink_015.png",
+        "sink/cargueiro_sink_016.png",
+        "sink/cargueiro_sink_017.png",
+        "sink/cargueiro_sink_018.png"
+      ]
+    }
+  },
+  "damage_overlays": {
+    "1": "damage/cargueiro_damage_casa_1.png",
+    "2": "damage/cargueiro_damage_casa_2.png",
+    "3": "damage/cargueiro_damage_casa_3.png",
+    "4": "damage/cargueiro_damage_casa_4.png"
+  },
+  "runtime_instructions": [
+    "Desenhe o sprite base quando o navio estiver visível.",
+    "Ao acertar uma casa, toque a animação hit da casa correspondente uma vez.",
+    "Depois do hit, mantenha o overlay damage da casa atingida sobre o sprite base.",
+    "Quando todas as quatro casas estiverem destruídas, toque sink uma vez e pare no último frame ou remova o sprite, conforme a regra visual do jogo.",
+    "As coordenadas das casas seguem cell_order e usam índice lógico 1..4."
+  ],
+  "transparent_background": true,
+  "spritesheet": false,
+  "source_reference": "navio-tanque-2.png"
+}

@@ -1,0 +1,229 @@
+{
+  "asset_id": "porta_avioes",
+  "display_name": "Porta-Aviões",
+  "type": "ship",
+  "ship_class": "aircraft_carrier",
+  "grid_size": {
+    "cols": 5,
+    "rows": 1
+  },
+  "cell_count": 5,
+  "orientation": "horizontal",
+  "pivot": "center",
+  "transparent_background": true,
+  "frame_size_px": {
+    "width": 1095,
+    "height": 294
+  },
+  "logical_cell_size_px": {
+    "width": 219,
+    "height": 294
+  },
+  "cell_mapping": [
+    {
+      "cell": 1,
+      "name": "popa",
+      "description": "Seção traseira do navio"
+    },
+    {
+      "cell": 2,
+      "name": "torre_comando",
+      "description": "Torre de comando e convés traseiro"
+    },
+    {
+      "cell": 3,
+      "name": "conves_central",
+      "description": "Centro do convés de voo"
+    },
+    {
+      "cell": 4,
+      "name": "conves_dianteiro",
+      "description": "Parte dianteira do convés"
+    },
+    {
+      "cell": 5,
+      "name": "proa",
+      "description": "Frente do navio"
+    }
+  ],
+  "base": {
+    "path": "base/porta_avioes_base.png"
+  },
+  "animations": {
+    "reveal": {
+      "fps": 16,
+      "loop": false,
+      "frame_count": 16,
+      "frames": [
+        "reveal/porta_avioes_reveal_001.png",
+        "reveal/porta_avioes_reveal_002.png",
+        "reveal/porta_avioes_reveal_003.png",
+        "reveal/porta_avioes_reveal_004.png",
+        "reveal/porta_avioes_reveal_005.png",
+        "reveal/porta_avioes_reveal_006.png",
+        "reveal/porta_avioes_reveal_007.png",
+        "reveal/porta_avioes_reveal_008.png",
+        "reveal/porta_avioes_reveal_009.png",
+        "reveal/porta_avioes_reveal_010.png",
+        "reveal/porta_avioes_reveal_011.png",
+        "reveal/porta_avioes_reveal_012.png",
+        "reveal/porta_avioes_reveal_013.png",
+        "reveal/porta_avioes_reveal_014.png",
+        "reveal/porta_avioes_reveal_015.png",
+        "reveal/porta_avioes_reveal_016.png"
+      ]
+    },
+    "hit_by_cell": {
+      "1": {
+        "fps": 24,
+        "loop": false,
+        "frame_count": 12,
+        "frames": [
+          "hit/casa_1/porta_avioes_hit_casa_1_001.png",
+          "hit/casa_1/porta_avioes_hit_casa_1_002.png",
+          "hit/casa_1/porta_avioes_hit_casa_1_003.png",
+          "hit/casa_1/porta_avioes_hit_casa_1_004.png",
+          "hit/casa_1/porta_avioes_hit_casa_1_005.png",
+          "hit/casa_1/porta_avioes_hit_casa_1_006.png",
+          "hit/casa_1/porta_avioes_hit_casa_1_007.png",
+          "hit/casa_1/porta_avioes_hit_casa_1_008.png",
+          "hit/casa_1/porta_avioes_hit_casa_1_009.png",
+          "hit/casa_1/porta_avioes_hit_casa_1_010.png",
+          "hit/casa_1/porta_avioes_hit_casa_1_011.png",
+          "hit/casa_1/porta_avioes_hit_casa_1_012.png"
+        ]
+      },
+      "2": {
+        "fps": 24,
+        "loop": false,
+        "frame_count": 12,
+        "frames": [
+          "hit/casa_2/porta_avioes_hit_casa_2_001.png",
+          "hit/casa_2/porta_avioes_hit_casa_2_002.png",
+          "hit/casa_2/porta_avioes_hit_casa_2_003.png",
+          "hit/casa_2/porta_avioes_hit_casa_2_004.png",
+          "hit/casa_2/porta_avioes_hit_casa_2_005.png",
+          "hit/casa_2/porta_avioes_hit_casa_2_006.png",
+          "hit/casa_2/porta_avioes_hit_casa_2_007.png",
+          "hit/casa_2/porta_avioes_hit_casa_2_008.png",
+          "hit/casa_2/porta_avioes_hit_casa_2_009.png",
+          "hit/casa_2/porta_avioes_hit_casa_2_010.png",
+          "hit/casa_2/porta_avioes_hit_casa_2_011.png",
+          "hit/casa_2/porta_avioes_hit_casa_2_012.png"
+        ]
+      },
+      "3": {
+        "fps": 24,
+        "loop": false,
+        "frame_count": 12,
+        "frames": [
+          "hit/casa_3/porta_avioes_hit_casa_3_001.png",
+          "hit/casa_3/porta_avioes_hit_casa_3_002.png",
+          "hit/casa_3/porta_avioes_hit_casa_3_003.png",
+          "hit/casa_3/porta_avioes_hit_casa_3_004.png",
+          "hit/casa_3/porta_avioes_hit_casa_3_005.png",
+          "hit/casa_3/porta_avioes_hit_casa_3_006.png",
+          "hit/casa_3/porta_avioes_hit_casa_3_007.png",
+          "hit/casa_3/porta_avioes_hit_casa_3_008.png",
+          "hit/casa_3/porta_avioes_hit_casa_3_009.png",
+          "hit/casa_3/porta_avioes_hit_casa_3_010.png",
+          "hit/casa_3/porta_avioes_hit_casa_3_011.png",
+          "hit/casa_3/porta_avioes_hit_casa_3_012.png"
+        ]
+      },
+      "4": {
+        "fps": 24,
+        "loop": false,
+        "frame_count": 12,
+        "frames": [
+          "hit/casa_4/porta_avioes_hit_casa_4_001.png",
+          "hit/casa_4/porta_avioes_hit_casa_4_002.png",
+          "hit/casa_4/porta_avioes_hit_casa_4_003.png",
+          "hit/casa_4/porta_avioes_hit_casa_4_004.png",
+          "hit/casa_4/porta_avioes_hit_casa_4_005.png",
+          "hit/casa_4/porta_avioes_hit_casa_4_006.png",
+          "hit/casa_4/porta_avioes_hit_casa_4_007.png",
+          "hit/casa_4/porta_avioes_hit_casa_4_008.png",
+          "hit/casa_4/porta_avioes_hit_casa_4_009.png",
+          "hit/casa_4/porta_avioes_hit_casa_4_010.png",
+          "hit/casa_4/porta_avioes_hit_casa_4_011.png",
+          "hit/casa_4/porta_avioes_hit_casa_4_012.png"
+        ]
+      },
+      "5": {
+        "fps": 24,
+        "loop": false,
+        "frame_count": 12,
+        "frames": [
+          "hit/casa_5/porta_avioes_hit_casa_5_001.png",
+          "hit/casa_5/porta_avioes_hit_casa_5_002.png",
+          "hit/casa_5/porta_avioes_hit_casa_5_003.png",
+          "hit/casa_5/porta_avioes_hit_casa_5_004.png",
+          "hit/casa_5/porta_avioes_hit_casa_5_005.png",
+          "hit/casa_5/porta_avioes_hit_casa_5_006.png",
+          "hit/casa_5/porta_avioes_hit_casa_5_007.png",
+          "hit/casa_5/porta_avioes_hit_casa_5_008.png",
+          "hit/casa_5/porta_avioes_hit_casa_5_009.png",
+          "hit/casa_5/porta_avioes_hit_casa_5_010.png",
+          "hit/casa_5/porta_avioes_hit_casa_5_011.png",
+          "hit/casa_5/porta_avioes_hit_casa_5_012.png"
+        ]
+      }
+    },
+    "sink": {
+      "fps": 18,
+      "loop": false,
+      "frame_count": 18,
+      "frames": [
+        "sink/porta_avioes_sink_001.png",
+        "sink/porta_avioes_sink_002.png",
+        "sink/porta_avioes_sink_003.png",
+        "sink/porta_avioes_sink_004.png",
+        "sink/porta_avioes_sink_005.png",
+        "sink/porta_avioes_sink_006.png",
+        "sink/porta_avioes_sink_007.png",
+        "sink/porta_avioes_sink_008.png",
+        "sink/porta_avioes_sink_009.png",
+        "sink/porta_avioes_sink_010.png",
+        "sink/porta_avioes_sink_011.png",
+        "sink/porta_avioes_sink_012.png",
+        "sink/porta_avioes_sink_013.png",
+        "sink/porta_avioes_sink_014.png",
+        "sink/porta_avioes_sink_015.png",
+        "sink/porta_avioes_sink_016.png",
+        "sink/porta_avioes_sink_017.png",
+        "sink/porta_avioes_sink_018.png"
+      ]
+    }
+  },
+  "damage_overlays": {
+    "1": "damage/porta_avioes_damage_casa_1.png",
+    "2": "damage/porta_avioes_damage_casa_2.png",
+    "3": "damage/porta_avioes_damage_casa_3.png",
+    "4": "damage/porta_avioes_damage_casa_4.png",
+    "5": "damage/porta_avioes_damage_casa_5.png"
+  },
+  "gameplay_rules": {
+    "hidden_until_discovered": true,
+    "play_reveal_animation_when_first_discovered": true,
+    "play_hit_animation_on_successful_attack": true,
+    "apply_damage_overlay_after_hit_animation": true,
+    "play_sink_animation_when_all_cells_destroyed": true,
+    "destroyed_when_hit_cells_equal": 5
+  },
+  "interpreter_instructions": {
+    "draw_order": [
+      "base_ship",
+      "damage_overlays",
+      "temporary_hit_animation",
+      "sink_animation"
+    ],
+    "when_ship_is_hidden": "Do not draw the ship or its damage overlays.",
+    "when_ship_is_discovered": "Play the reveal animation once, then draw the base ship.",
+    "when_cell_is_hit": "Play the hit animation for the specific cell. After the animation finishes, mark that cell as damaged and render its permanent damage overlay.",
+    "when_multiple_cells_are_damaged": "Draw the base ship once, then draw all active damage overlays in ascending cell order.",
+    "when_all_cells_are_hit": "Play the sink animation once and mark the ship as destroyed.",
+    "cell_indexing": "Cells are indexed from left to right when the ship is horizontal: 1, 2, 3, 4, 5.",
+    "rotation_rule": "For vertical placement, the game may rotate the final composed sprite 90 degrees clockwise instead of requiring separate vertical assets."
+  }
+}
