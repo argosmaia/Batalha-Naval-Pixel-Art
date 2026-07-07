@@ -1,0 +1,186 @@
+{
+  "asset_id": "submarino",
+  "display_name": "Submarino",
+  "type": "ship",
+  "ship_class": "submarine",
+  "grid_size": {
+    "cols": 3,
+    "rows": 1
+  },
+  "cell_size_px": {
+    "width": 128,
+    "height": 128
+  },
+  "canvas_size_px": {
+    "width": 384,
+    "height": 128
+  },
+  "cell_count": 3,
+  "orientation": "horizontal",
+  "pivot": "center",
+  "transparent_background": true,
+  "source_references": {
+    "topdown_vertical": "reference/submarino_referencia_topdown_vertical.png",
+    "horizontal_side_profile": "reference/submarino_referencia_horizontal_lateral.png"
+  },
+  "cell_mapping": [
+    {
+      "cell": 1,
+      "name": "popa_propulsao",
+      "description": "Seção traseira do submarino com hélice, lemes e propulsão"
+    },
+    {
+      "cell": 2,
+      "name": "torre_comando",
+      "description": "Seção central com torre de comando, periscópio, sensores e escotilhas"
+    },
+    {
+      "cell": 3,
+      "name": "proa",
+      "description": "Frente do submarino com casco arredondado, escotilhas e navegação"
+    }
+  ],
+  "base": {
+    "path": "base/submarino_base.png",
+    "vertical_alternative_path": "base/submarino_base_vertical.png"
+  },
+  "animations": {
+    "reveal": {
+      "fps": 16,
+      "loop": false,
+      "frame_count": 16,
+      "frames": [
+        "reveal/submarino_reveal_001.png",
+        "reveal/submarino_reveal_002.png",
+        "reveal/submarino_reveal_003.png",
+        "reveal/submarino_reveal_004.png",
+        "reveal/submarino_reveal_005.png",
+        "reveal/submarino_reveal_006.png",
+        "reveal/submarino_reveal_007.png",
+        "reveal/submarino_reveal_008.png",
+        "reveal/submarino_reveal_009.png",
+        "reveal/submarino_reveal_010.png",
+        "reveal/submarino_reveal_011.png",
+        "reveal/submarino_reveal_012.png",
+        "reveal/submarino_reveal_013.png",
+        "reveal/submarino_reveal_014.png",
+        "reveal/submarino_reveal_015.png",
+        "reveal/submarino_reveal_016.png"
+      ]
+    },
+    "hit_by_cell": {
+      "1": {
+        "fps": 24,
+        "loop": false,
+        "frame_count": 12,
+        "frames": [
+          "hit/casa_1/submarino_hit_casa_1_001.png",
+          "hit/casa_1/submarino_hit_casa_1_002.png",
+          "hit/casa_1/submarino_hit_casa_1_003.png",
+          "hit/casa_1/submarino_hit_casa_1_004.png",
+          "hit/casa_1/submarino_hit_casa_1_005.png",
+          "hit/casa_1/submarino_hit_casa_1_006.png",
+          "hit/casa_1/submarino_hit_casa_1_007.png",
+          "hit/casa_1/submarino_hit_casa_1_008.png",
+          "hit/casa_1/submarino_hit_casa_1_009.png",
+          "hit/casa_1/submarino_hit_casa_1_010.png",
+          "hit/casa_1/submarino_hit_casa_1_011.png",
+          "hit/casa_1/submarino_hit_casa_1_012.png"
+        ]
+      },
+      "2": {
+        "fps": 24,
+        "loop": false,
+        "frame_count": 12,
+        "frames": [
+          "hit/casa_2/submarino_hit_casa_2_001.png",
+          "hit/casa_2/submarino_hit_casa_2_002.png",
+          "hit/casa_2/submarino_hit_casa_2_003.png",
+          "hit/casa_2/submarino_hit_casa_2_004.png",
+          "hit/casa_2/submarino_hit_casa_2_005.png",
+          "hit/casa_2/submarino_hit_casa_2_006.png",
+          "hit/casa_2/submarino_hit_casa_2_007.png",
+          "hit/casa_2/submarino_hit_casa_2_008.png",
+          "hit/casa_2/submarino_hit_casa_2_009.png",
+          "hit/casa_2/submarino_hit_casa_2_010.png",
+          "hit/casa_2/submarino_hit_casa_2_011.png",
+          "hit/casa_2/submarino_hit_casa_2_012.png"
+        ]
+      },
+      "3": {
+        "fps": 24,
+        "loop": false,
+        "frame_count": 12,
+        "frames": [
+          "hit/casa_3/submarino_hit_casa_3_001.png",
+          "hit/casa_3/submarino_hit_casa_3_002.png",
+          "hit/casa_3/submarino_hit_casa_3_003.png",
+          "hit/casa_3/submarino_hit_casa_3_004.png",
+          "hit/casa_3/submarino_hit_casa_3_005.png",
+          "hit/casa_3/submarino_hit_casa_3_006.png",
+          "hit/casa_3/submarino_hit_casa_3_007.png",
+          "hit/casa_3/submarino_hit_casa_3_008.png",
+          "hit/casa_3/submarino_hit_casa_3_009.png",
+          "hit/casa_3/submarino_hit_casa_3_010.png",
+          "hit/casa_3/submarino_hit_casa_3_011.png",
+          "hit/casa_3/submarino_hit_casa_3_012.png"
+        ]
+      }
+    },
+    "sink": {
+      "fps": 18,
+      "loop": false,
+      "frame_count": 18,
+      "frames": [
+        "sink/submarino_sink_001.png",
+        "sink/submarino_sink_002.png",
+        "sink/submarino_sink_003.png",
+        "sink/submarino_sink_004.png",
+        "sink/submarino_sink_005.png",
+        "sink/submarino_sink_006.png",
+        "sink/submarino_sink_007.png",
+        "sink/submarino_sink_008.png",
+        "sink/submarino_sink_009.png",
+        "sink/submarino_sink_010.png",
+        "sink/submarino_sink_011.png",
+        "sink/submarino_sink_012.png",
+        "sink/submarino_sink_013.png",
+        "sink/submarino_sink_014.png",
+        "sink/submarino_sink_015.png",
+        "sink/submarino_sink_016.png",
+        "sink/submarino_sink_017.png",
+        "sink/submarino_sink_018.png"
+      ]
+    }
+  },
+  "damage_overlays": {
+    "1": "damage/submarino_damage_casa_1.png",
+    "2": "damage/submarino_damage_casa_2.png",
+    "3": "damage/submarino_damage_casa_3.png"
+  },
+  "gameplay_rules": {
+    "hidden_until_discovered": true,
+    "play_reveal_animation_when_first_discovered": true,
+    "play_hit_animation_on_successful_attack": true,
+    "apply_damage_overlay_after_hit_animation": true,
+    "play_sink_animation_when_all_cells_destroyed": true,
+    "destroyed_when_hit_cells_equal": 3
+  },
+  "interpreter_instructions": {
+    "draw_order": [
+      "base_ship",
+      "damage_overlays",
+      "temporary_hit_animation",
+      "sink_animation"
+    ],
+    "when_ship_is_hidden": "Do not draw the ship or its damage overlays.",
+    "when_ship_is_discovered": "Play the reveal animation once, then draw the base ship.",
+    "when_cell_is_hit": "Play the hit animation for the specific cell. After the animation finishes, mark that cell as damaged and render its permanent damage overlay.",
+    "when_multiple_cells_are_damaged": "Draw the base ship once, then draw all active damage overlays in ascending cell order.",
+    "when_all_cells_are_hit": "Play the sink animation once and mark the submarine as destroyed.",
+    "cell_indexing": "Cells are indexed from left to right when the submarine is horizontal: 1, 2, 3.",
+    "vertical_rule": "Use base/submarino_base_vertical.png when the submarine is placed vertically, or rotate the fully composed horizontal sprite after composing base, overlays and active animation.",
+    "animation_lock": "During hit and sink animations, keep position, scale and grid alignment fixed.",
+    "asset_consistency": "All horizontal animation frames use 384x128 px and transparent background."
+  }
+}
