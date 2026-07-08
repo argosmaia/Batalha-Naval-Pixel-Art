@@ -33,10 +33,10 @@ pub use the_experience::TheExperienceAi;
 use crate::domain::player::AiLevel;
 
 /// Instancia a estratégia de IA correta para o nível de dificuldade fornecido.
-pub fn create_strategy(level: AiLevel) -> Box<dyn AiStrategy> {
+pub fn create_strategy(level: AiLevel, board_size: u8) -> Box<dyn AiStrategy> {
     match level {
         AiLevel::Noob        => Box::new(NoobAi::new()),
-        AiLevel::Player      => Box::new(PlayerAi::new()),
+        AiLevel::Player      => Box::new(PlayerAi::new(board_size)),
         AiLevel::Killer      => Box::new(KillerAi::new(5_000)),
         AiLevel::Destroyer   => Box::new(DestroyerAi::new(5_000)),
         AiLevel::TheExperience => Box::new(TheExperienceAi::new()),

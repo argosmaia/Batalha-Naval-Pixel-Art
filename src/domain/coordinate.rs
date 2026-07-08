@@ -7,8 +7,8 @@ use crate::core::error::DomainError;
 use serde::{Deserialize, Serialize};
 use std::fmt;
 
-/// Constante de tamanho do tabuleiro (Batalha Naval padrão: 10×10).
-pub const BOARD_SIZE: u8 = 10;
+/// Constante de tamanho do tabuleiro (Batalha Naval padrão: 10×10, mas estendido para 20x20).
+pub const BOARD_SIZE: u8 = 20;
 
 /// Uma posição imutável (coluna, linha) em um tabuleiro 10×10.
 ///
@@ -96,9 +96,9 @@ mod tests {
 
     #[test]
     fn out_of_bounds_returns_error() {
-        assert!(Coordinate::new(10, 0).is_err());
-        assert!(Coordinate::new(0, 10).is_err());
-        assert!(Coordinate::new(10, 10).is_err());
+        assert!(Coordinate::new(BOARD_SIZE, 0).is_err());
+        assert!(Coordinate::new(0, BOARD_SIZE).is_err());
+        assert!(Coordinate::new(BOARD_SIZE, BOARD_SIZE).is_err());
     }
 
     #[test]

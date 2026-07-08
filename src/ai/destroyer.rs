@@ -81,7 +81,7 @@ impl DestroyerAi {
             for &(dc, dr) in deltas {
                 let nc = c + dc;
                 let nr = r + dr;
-                if nc >= 0 && nr >= 0 && nc < BOARD_SIZE as i32 && nr < BOARD_SIZE as i32 {
+                if nc >= 0 && nr >= 0 && nc < snapshot.size as i32 && nr < snapshot.size as i32 {
                     let coord = Coordinate::new_unchecked(nc as u8, nr as u8);
                     if snapshot.is_unattacked(coord) && !candidates.contains(&coord) {
                         candidates.push(coord);
@@ -180,7 +180,7 @@ mod tests {
     #[test]
     fn destroyer_picks_unattacked() {
         let mut ai = DestroyerAi::new(50);
-        let snapshot = BoardSnapshot::new(vec![ShipKind::Carrier]);
+        let snapshot = BoardSnapshot::new(10, vec![ShipKind::Carrier]);
         let coord = ai.choose_attack(&snapshot);
         assert!(snapshot.is_unattacked(coord));
     }

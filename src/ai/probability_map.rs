@@ -23,9 +23,9 @@ use crate::{
     },
 };
 
-pub const SIZE: usize = BOARD_SIZE as usize;
+pub const SIZE: usize = 20;
 
-/// Uma matriz 10×10 de probabilidades de ataque.
+/// Uma matriz 20×20 (ou menor conforme o tamanho real do jogo) de probabilidades de ataque.
 #[derive(Debug, Clone)]
 pub struct ProbabilityMap {
     pub values: [[f32; SIZE]; SIZE],
@@ -37,10 +37,6 @@ impl ProbabilityMap {
     }
 
     /// Constrói o mapa de probabilidade a partir de um snapshot do tabuleiro.
-    ///
-    /// Para cada navio restante e cada posicionamento possível desse navio,
-    /// verifica se o posicionamento é consistente com o estado conhecido. Se sim,
-    /// incrementa cada célula coberta pelo posicionamento.
     pub fn build(snapshot: &BoardSnapshot) -> Self {
         let mut counts = [[0u32; SIZE]; SIZE];
         let total_placements = Self::count_all_placements(snapshot, &mut counts);
@@ -50,9 +46,10 @@ impl ProbabilityMap {
             return map;
         }
 
+        let size = snapshot.size as usize;
         // Normalização: células com água (Miss) conhecida recebem 0; acertos podem ser priorizados.
-        for row in 0..SIZE {
-            for col in 0..SIZE {
+        for row in 0..size {
+            for col in 0..size {
                 let coord = Coordinate::new_unchecked(col as u8, row as u8);
                 match snapshot.cells[row][col] {
                     Some(AttackResult::Miss) => map.values[row][col] = 0.0,
@@ -63,7 +60,7 @@ impl ProbabilityMap {
                             counts[row][col] as f32 / total_placements as f32;
                     }
                 }
-                let _ = coord; // suprime aviso de não utilizado
+                let _ = coord;
             }
         }
         map
@@ -76,11 +73,13 @@ impl ProbabilityMap {
         counts: &mut [[u32; SIZE]; SIZE],
     ) -> u64 {
         let mut total: u64 = 0;
+        let size = snapshot.size as usize;
         for &kind in &snapshot.remaining_ships {
             let ship_size = kind.size() as usize;
+            if ship_size > size { continue; }
             // Posicionamentos horizontais
-            for row in 0..SIZE {
-                for col in 0..=(SIZE - ship_size) {
+            for row in 0..size {
+                for col in 0..=size.saturating_sub(ship_size) {
                     if Self::placement_valid(snapshot, col, row, ship_size, true) {
                         for k in 0..ship_size {
                             counts[row][col + k] += 1;
@@ -90,8 +89,8 @@ impl ProbabilityMap {
                 }
             }
             // Posicionamentos verticais
-            for row in 0..=(SIZE - ship_size) {
-                for col in 0..SIZE {
+            for row in 0..=size.saturating_sub(ship_size) {
+                for col in 0..size {
                     if Self::placement_valid(snapshot, col, row, ship_size, false) {
                         for k in 0..ship_size {
                             counts[row + k][col] += 1;
@@ -116,6 +115,9 @@ impl ProbabilityMap {
         let mut has_unattacked = false;
         for k in 0..size {
             let (c, r) = if horizontal { (col + k, row) } else { (col, row + k) };
+            if r >= snapshot.size as usize || c >= snapshot.size as usize {
+                return false;
+            }
             match snapshot.cells[r][c] {
                 Some(AttackResult::Miss) => return false,  // bloqueado
                 Some(AttackResult::Sunk(_)) => return false, // célula pertence a navio já afundado
@@ -130,8 +132,9 @@ impl ProbabilityMap {
     pub fn best_target(&self, snapshot: &BoardSnapshot) -> Option<Coordinate> {
         let mut best_coord = None;
         let mut best_val = -1.0f32;
-        for row in 0..SIZE {
-            for col in 0..SIZE {
+        let size = snapshot.size as usize;
+        for row in 0..size {
+            for col in 0..size {
                 let c = Coordinate::new_unchecked(col as u8, row as u8);
                 if snapshot.is_unattacked(c) && self.values[row][col] > best_val {
                     best_val = self.values[row][col];
@@ -161,7 +164,7 @@ mod tests {
 
     #[test]
     fn empty_snapshot_generates_nonzero_probabilities() {
-        let snapshot = BoardSnapshot::new(vec![ShipKind::Destroyer]);
+        let snapshot = BoardSnapshot::new(10, vec![ShipKind::Destroyer]);
         let map = ProbabilityMap::build(&snapshot);
         let total: f32 = map.values.iter().flatten().sum();
         assert!(total > 0.0);
@@ -169,7 +172,7 @@ mod tests {
 
     #[test]
     fn missed_cells_have_zero_probability() {
-        let mut snapshot = BoardSnapshot::new(vec![ShipKind::Destroyer]);
+        let mut snapshot = BoardSnapshot::new(10, vec![ShipKind::Destroyer]);
         let coord = Coordinate::new_unchecked(0, 0);
         snapshot.record(coord, AttackResult::Miss);
         let map = ProbabilityMap::build(&snapshot);
@@ -178,7 +181,7 @@ mod tests {
 
     #[test]
     fn best_target_is_always_unattacked() {
-        let mut snapshot = BoardSnapshot::new(vec![ShipKind::Carrier]);
+        let mut snapshot = BoardSnapshot::new(10, vec![ShipKind::Carrier]);
         // Ataca um monte de células
         for col in 0..5u8 {
             snapshot.record(Coordinate::new_unchecked(col, 0), AttackResult::Miss);

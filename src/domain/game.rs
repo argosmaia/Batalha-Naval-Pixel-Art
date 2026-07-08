@@ -158,7 +158,8 @@ impl Game {
         );
         self.history.push(turn);
 
-        self.check_victory_and_advance(attacker_id);
+        let hit_something = matches!(result, AttackResult::Hit | AttackResult::Sunk(_));
+        self.check_victory_and_advance(attacker_id, hit_something);
         Ok(result)
     }
 
@@ -215,7 +216,8 @@ impl Game {
         let turn = Turn::new(self.turn_number, player_id, TurnAction::BombardmentLaunch { center });
         self.history.push(turn);
 
-        self.check_victory_and_advance(player_id);
+        let hit_something = result.hits.iter().any(|(_, r)| matches!(r, AttackResult::Hit | AttackResult::Sunk(_)));
+        self.check_victory_and_advance(player_id, hit_something);
         Ok(result)
     }
 
@@ -231,7 +233,7 @@ impl Game {
         Ok(())
     }
 
-    fn check_victory_and_advance(&mut self, attacker_id: Uuid) {
+    fn check_victory_and_advance(&mut self, attacker_id: Uuid, hit_something: bool) {
         let opponent_lost = if self.player_one.id == attacker_id {
             self.player_two.board.all_ships_sunk()
         } else {
@@ -243,7 +245,11 @@ impl Game {
             self.phase = GamePhase::Finished;
             info!("[Jogo] {} — Vencedor: {:?}", self.id, attacker_id);
         } else {
-            self.advance_turn();
+            if hit_something {
+                info!("[Jogo] Jogador {:?} acertou e ganhou outra jogada.", attacker_id);
+            } else {
+                self.advance_turn();
+            }
         }
     }
 
@@ -322,5 +328,17 @@ mod tests {
 
         game.process_attack(p1_id, Coordinate::new_unchecked(9, 9)).unwrap(); // miss
         assert_eq!(game.current_player().id, p2_id);
+    }
+
+    #[test]
+    fn normal_attack_hit_grants_extra_turn() {
+        let mut game = setup_full_game();
+        let p1_id = game.player_one.id;
+
+        // Ataca uma posição onde sabemos que há um navio posicionado em setup_full_game (por exemplo, (0, 0) que é o Destroyer do p2)
+        let result = game.process_attack(p1_id, Coordinate::new_unchecked(0, 0)).unwrap();
+        assert_eq!(result, AttackResult::Hit);
+        // O jogador atual ainda deve ser p1
+        assert_eq!(game.current_player().id, p1_id);
     }
 }

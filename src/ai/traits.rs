@@ -21,8 +21,9 @@ use serde::{Deserialize, Serialize};
 ///   dos cálculos de probabilidade).
 #[derive(Debug, Clone)]
 pub struct BoardSnapshot {
+    pub size: u8,
     /// Resultado de cada célula: `None` = ainda não atacada.
-    pub cells: [[Option<AttackResult>; BOARD_SIZE as usize]; BOARD_SIZE as usize],
+    pub cells: Vec<Vec<Option<AttackResult>>>,
     /// Tipos de navio confirmados como afundados.
     pub sunk_ships: Vec<ShipKind>,
     /// Tipos de navio que ainda estão vivos no tabuleiro do oponente.
@@ -30,9 +31,10 @@ pub struct BoardSnapshot {
 }
 
 impl BoardSnapshot {
-    pub fn new(remaining_ships: Vec<ShipKind>) -> Self {
+    pub fn new(size: u8, remaining_ships: Vec<ShipKind>) -> Self {
         Self {
-            cells: [[None; BOARD_SIZE as usize]; BOARD_SIZE as usize],
+            size,
+            cells: vec![vec![None; size as usize]; size as usize],
             sunk_ships: Vec::new(),
             remaining_ships,
         }
@@ -57,8 +59,8 @@ impl BoardSnapshot {
     /// Coleta todas as coordenadas que ainda não foram atacadas.
     pub fn unattacked_coords(&self) -> Vec<Coordinate> {
         let mut out = Vec::new();
-        for row in 0..BOARD_SIZE {
-            for col in 0..BOARD_SIZE {
+        for row in 0..self.size {
+            for col in 0..self.size {
                 let c = Coordinate::new_unchecked(col, row);
                 if self.is_unattacked(c) {
                     out.push(c);
@@ -71,8 +73,8 @@ impl BoardSnapshot {
     /// Coleta todas as coordenadas que resultaram em um Acerto (Hit) (não Afundou/Sunk, não Água/Miss).
     pub fn hit_coords(&self) -> Vec<Coordinate> {
         let mut out = Vec::new();
-        for row in 0..BOARD_SIZE {
-            for col in 0..BOARD_SIZE {
+        for row in 0..self.size {
+            for col in 0..self.size {
                 let c = Coordinate::new_unchecked(col, row);
                 if matches!(self.cells[row as usize][col as usize], Some(AttackResult::Hit)) {
                     out.push(c);
@@ -108,7 +110,7 @@ impl PersistentHeatMap {
     /// Obtém a probabilidade normalizada de uma coordenada [0.0, 1.0].
     pub fn probability(&self, coord: Coordinate) -> f32 {
         let total: u32 = self.placement_freq.iter().flatten().sum();
-        if total == 0 { return 1.0 / (BOARD_SIZE * BOARD_SIZE) as f32; }
+        if total == 0 { return 1.0 / (BOARD_SIZE as f32 * BOARD_SIZE as f32); }
         self.placement_freq[coord.row() as usize][coord.col() as usize] as f32 / total as f32
     }
 }

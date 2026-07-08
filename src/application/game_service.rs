@@ -58,8 +58,8 @@ impl GameService {
         let player_one = Player::new_human(human_name);
         let player_two = Player::new_ai("IA", ai_level);
 
-        let remaining_ships = STANDARD_FLEET.iter().map(|(k, _)| *k).collect();
-        let ai_snapshot = Some(BoardSnapshot::new(remaining_ships));
+        let remaining_ships = STANDARD_FLEET.iter().map(|&(k, _)| k).collect();
+        let ai_snapshot = Some(BoardSnapshot::new(10, remaining_ships));
 
         let mut bus = EventBus::new();
         bus.subscribe(Box::new(LoggingEventHandler));
@@ -75,7 +75,7 @@ impl GameService {
             bus,
             repo,
             notifier,
-            ai_strategy: Some(create_strategy(ai_level)),
+            ai_strategy: Some(create_strategy(ai_level, 10)),
             ai_snapshot,
         })
     }
@@ -134,7 +134,7 @@ impl GameService {
     pub fn auto_place(
         &mut self,
         player_id: Uuid,
-        mut rng: &mut crate::utils::random::Rng,
+        rng: &mut crate::utils::random::Rng,
     ) -> Result<(), AppError> {
         let is_p1 = self.game.player_one.id == player_id;
         let player = if is_p1 { &mut self.game.player_one } else { &mut self.game.player_two };
@@ -199,6 +199,35 @@ impl GameService {
         }
 
         Ok(output.result)
+    }
+
+    /// Executa o radar de um jogador humano.
+    pub fn human_radar(&mut self, center: Coordinate) -> Result<crate::domain::radar::RadarResult, AppError> {
+        let player_id = self.game.current_player().id;
+        let result = attack::execute_radar(
+            self.game.id,
+            player_id,
+            center,
+            self.repo.as_ref(),
+            &mut self.bus,
+        )?;
+        self.game = self.repo.load_game(self.game.id)?;
+        Ok(result)
+    }
+
+    /// Executa o bombardeio de um jogador humano.
+    pub fn human_bombardment(&mut self, center: Coordinate) -> Result<crate::domain::bombardment::BombardmentResult, AppError> {
+        let player_id = self.game.current_player().id;
+        let result = attack::execute_bombardment(
+            self.game.id,
+            player_id,
+            center,
+            self.repo.as_ref(),
+            &mut self.bus,
+            self.notifier.as_ref(),
+        )?;
+        self.game = self.repo.load_game(self.game.id)?;
+        Ok(result)
     }
 
     /// Executa o turno da IA.

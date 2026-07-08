@@ -143,7 +143,8 @@ mod tests {
 
     #[test]
     fn compute_positions_out_of_bounds_returns_none() {
-        let origin = Coordinate::new_unchecked(8, 0);
+        let size = crate::domain::coordinate::BOARD_SIZE;
+        let origin = Coordinate::new_unchecked(size - 2, 0);
         let result = compute_positions(origin, Direction::Horizontal, 4);
         assert!(result.is_none());
     }

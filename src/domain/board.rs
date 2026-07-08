@@ -28,36 +28,48 @@ pub enum CellState {
     Hit,
 }
 
-/// Uma grade de células 10×10.
+/// Uma grade de células configurável (por padrão 10x10).
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Board {
-    /// Array linear, indexado como `cells[row * BOARD_SIZE + col]`.
+    size: u8,
+    /// Array linear, indexado como `cells[row * size + col]`.
     cells: Vec<CellState>,
     /// Navios posicionados neste tabuleiro.
     ships: Vec<Ship>,
 }
 
 impl Board {
-    /// Cria um tabuleiro vazio.
+    /// Cria um tabuleiro de tamanho padrão (10x10).
     pub fn new() -> Self {
+        Self::new_with_size(10)
+    }
+
+    /// Cria um tabuleiro com tamanho customizado.
+    pub fn new_with_size(size: u8) -> Self {
         Self {
-            cells: vec![CellState::Empty; (BOARD_SIZE as usize) * (BOARD_SIZE as usize)],
+            size,
+            cells: vec![CellState::Empty; (size as usize) * (size as usize)],
             ships: Vec::new(),
         }
     }
 
+    /// Retorna o tamanho do tabuleiro.
+    pub fn size(&self) -> u8 {
+        self.size
+    }
+
     // ── Acessores de Células ──────────────────────────────────────────────────
 
-    fn index(coord: Coordinate) -> usize {
-        coord.row() as usize * BOARD_SIZE as usize + coord.col() as usize
+    fn index(&self, coord: Coordinate) -> usize {
+        coord.row() as usize * self.size as usize + coord.col() as usize
     }
 
     pub fn cell(&self, coord: Coordinate) -> CellState {
-        self.cells[Self::index(coord)]
+        self.cells[self.index(coord)]
     }
 
     fn set_cell(&mut self, coord: Coordinate, state: CellState) {
-        let idx = Self::index(coord);
+        let idx = self.index(coord);
         self.cells[idx] = state;
     }
 
@@ -68,6 +80,9 @@ impl Board {
     /// Retorna um erro se alguma posição já estiver ocupada ou fora dos limites.
     pub fn place_ship(&mut self, ship: Ship) -> Result<(), DomainError> {
         for &pos in ship.positions() {
+            if pos.col() >= self.size || pos.row() >= self.size {
+                return Err(DomainError::InvalidCoordinate(pos.col(), pos.row()));
+            }
             match self.cell(pos) {
                 CellState::Ship => return Err(DomainError::ShipOverlap),
                 CellState::Empty => {}
@@ -88,6 +103,9 @@ impl Board {
     /// Retorna o resultado e, opcionalmente, o tipo de navio afundado.
     /// Retorna um erro se a célula já tiver sido atacada anteriormente.
     pub fn receive_attack(&mut self, coord: Coordinate) -> Result<AttackResult, DomainError> {
+        if coord.col() >= self.size || coord.row() >= self.size {
+            return Err(DomainError::InvalidCoordinate(coord.col(), coord.row()));
+        }
         match self.cell(coord) {
             CellState::Missed | CellState::Hit => {
                 Err(DomainError::CellAlreadyAttacked(coord.col(), coord.row()))
@@ -138,8 +156,8 @@ impl Board {
             .enumerate()
             .filter(|(_, &s)| s == CellState::Ship || s == CellState::Hit)
             .map(|(i, _)| {
-                let col = (i % BOARD_SIZE as usize) as u8;
-                let row = (i / BOARD_SIZE as usize) as u8;
+                let col = (i % self.size as usize) as u8;
+                let row = (i / self.size as usize) as u8;
                 Coordinate::new_unchecked(col, row)
             })
             .collect()
@@ -152,8 +170,8 @@ impl Board {
             .enumerate()
             .filter(|(_, &s)| s == CellState::Missed || s == CellState::Hit)
             .map(|(i, _)| {
-                let col = (i % BOARD_SIZE as usize) as u8;
-                let row = (i / BOARD_SIZE as usize) as u8;
+                let col = (i % self.size as usize) as u8;
+                let row = (i / self.size as usize) as u8;
                 Coordinate::new_unchecked(col, row)
             })
             .collect()
@@ -166,8 +184,8 @@ impl Board {
             .enumerate()
             .filter(|(_, &s)| s == CellState::Empty || s == CellState::Ship)
             .map(|(i, _)| {
-                let col = (i % BOARD_SIZE as usize) as u8;
-                let row = (i / BOARD_SIZE as usize) as u8;
+                let col = (i % self.size as usize) as u8;
+                let row = (i / self.size as usize) as u8;
                 Coordinate::new_unchecked(col, row)
             })
             .collect()

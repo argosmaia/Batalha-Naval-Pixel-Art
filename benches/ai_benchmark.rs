@@ -7,7 +7,7 @@ use battle_naval::{
 fn killer_ai_benchmark(c: &mut Criterion) {
     c.bench_function("KillerAi::choose_attack (5000 sims)", |b| {
         let mut ai = KillerAi::new(5_000);
-        let snapshot = BoardSnapshot::new(vec![
+        let snapshot = BoardSnapshot::new(10, vec![
             ShipKind::Carrier,
             ShipKind::Battleship,
             ShipKind::Cruiser,

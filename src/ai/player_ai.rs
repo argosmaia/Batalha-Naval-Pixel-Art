@@ -31,27 +31,29 @@ pub struct PlayerAi {
     target_queue: VecDeque<Coordinate>,
     /// As células de acerto pertencentes ao navio atualmente sob mira.
     active_hits: Vec<Coordinate>,
+    board_size: u8,
 }
 
 impl PlayerAi {
-    pub fn new() -> Self {
+    pub fn new(board_size: u8) -> Self {
         Self {
             rng: Rng::new(),
             mode: Mode::Hunt,
             target_queue: VecDeque::new(),
             active_hits: Vec::new(),
+            board_size,
         }
     }
 
     /// Gera os vizinhos de `coord` que estão dentro dos limites e não foram atacados.
-    fn neighbours(coord: Coordinate, snapshot: &BoardSnapshot) -> Vec<Coordinate> {
+    fn neighbours(&self, coord: Coordinate, snapshot: &BoardSnapshot) -> Vec<Coordinate> {
         let (col, row) = (coord.col() as i32, coord.row() as i32);
         [(0i32, -1i32), (0, 1), (-1, 0), (1, 0)]
             .iter()
             .filter_map(|(dc, dr)| {
                 let nc = col + dc;
                 let nr = row + dr;
-                if nc >= 0 && nr >= 0 && nc < BOARD_SIZE as i32 && nr < BOARD_SIZE as i32 {
+                if nc >= 0 && nr >= 0 && nc < self.board_size as i32 && nr < self.board_size as i32 {
                     let c = Coordinate::new_unchecked(nc as u8, nr as u8);
                     if snapshot.is_unattacked(c) { Some(c) } else { None }
                 } else {
@@ -63,7 +65,7 @@ impl PlayerAi {
 
     /// Adiciona todos os vizinhos válidos de `coord` na fila de alvos.
     fn enqueue_neighbours(&mut self, coord: Coordinate, snapshot: &BoardSnapshot) {
-        for n in Self::neighbours(coord, snapshot) {
+        for n in self.neighbours(coord, snapshot) {
             if !self.target_queue.contains(&n) {
                 self.target_queue.push_back(n);
             }
@@ -129,7 +131,7 @@ impl AiStrategy for PlayerAi {
                 for (dc, dr) in [(0i32,-1),(0,1),(-1,0),(1,0)] {
                     let nc = c + dc;
                     let nr = r + dr;
-                    if nc >= 0 && nr >= 0 && nc < BOARD_SIZE as i32 && nr < BOARD_SIZE as i32 {
+                    if nc >= 0 && nr >= 0 && nc < self.board_size as i32 && nr < self.board_size as i32 {
                         let candidate = Coordinate::new_unchecked(nc as u8, nr as u8);
                         if !self.target_queue.contains(&candidate) {
                             self.target_queue.push_back(candidate);
@@ -155,7 +157,7 @@ impl AiStrategy for PlayerAi {
 }
 
 impl Default for PlayerAi {
-    fn default() -> Self { Self::new() }
+    fn default() -> Self { Self::new(10) }
 }
 
 #[cfg(test)]
@@ -165,13 +167,13 @@ mod tests {
 
     #[test]
     fn starts_in_hunt_mode() {
-        let ai = PlayerAi::new();
+        let ai = PlayerAi::new(10);
         assert_eq!(ai.mode, Mode::Hunt);
     }
 
     #[test]
     fn hit_switches_to_target_mode() {
-        let mut ai = PlayerAi::new();
+        let mut ai = PlayerAi::new(10);
         let coord = Coordinate::new_unchecked(5, 5);
         ai.on_result(coord, AttackResult::Hit);
         assert_eq!(ai.mode, Mode::Target);
@@ -180,7 +182,7 @@ mod tests {
 
     #[test]
     fn sunk_returns_to_hunt_mode() {
-        let mut ai = PlayerAi::new();
+        let mut ai = PlayerAi::new(10);
         ai.on_result(Coordinate::new_unchecked(5, 5), AttackResult::Hit);
         ai.on_result(Coordinate::new_unchecked(5, 5), AttackResult::Sunk(ShipKind::Destroyer));
         assert_eq!(ai.mode, Mode::Hunt);

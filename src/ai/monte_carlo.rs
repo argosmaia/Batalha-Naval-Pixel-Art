@@ -33,12 +33,13 @@ pub fn run(snapshot: &BoardSnapshot, simulations: usize) -> [[f32; SIZE]; SIZE] 
     let mut counts = [[0u32; SIZE]; SIZE];
     let mut accepted = 0u32;
     let mut rng = Rng::new();
+    let size = snapshot.size as usize;
 
     for _ in 0..simulations {
         if let Some(board) = random_consistent_board(snapshot, &mut rng) {
             accepted += 1;
-            for row in 0..SIZE {
-                for col in 0..SIZE {
+            for row in 0..size {
+                for col in 0..size {
                     if board[row][col] {
                         counts[row][col] += 1;
                     }
@@ -50,12 +51,12 @@ pub fn run(snapshot: &BoardSnapshot, simulations: usize) -> [[f32; SIZE]; SIZE] 
     log::debug!("[IA::MonteCarlo] aceitou {}/{} simulações", accepted, simulations);
 
     if accepted == 0 {
-        return [[1.0 / (SIZE * SIZE) as f32; SIZE]; SIZE];
+        return [[1.0 / (size * size) as f32; SIZE]; SIZE];
     }
 
     let mut heat = [[0.0f32; SIZE]; SIZE];
-    for row in 0..SIZE {
-        for col in 0..SIZE {
+    for row in 0..size {
+        for col in 0..size {
             let c = Coordinate::new_unchecked(col as u8, row as u8);
             // Células já atacadas ficam como 0 na saída.
             if snapshot.is_unattacked(c) {
@@ -68,9 +69,6 @@ pub fn run(snapshot: &BoardSnapshot, simulations: usize) -> [[f32; SIZE]; SIZE] 
 
 /// Gera um posicionamento aleatório de tabuleiro de `remaining_ships` que seja consistente
 /// com os resultados de ataque conhecidos em `snapshot`.
-///
-/// Retorna `Some(board)` onde `board[row][col]` é `true` se um navio ocupar
-/// aquela célula. Retorna `None` após muitas tentativas falhas.
 fn random_consistent_board(
     snapshot: &BoardSnapshot,
     rng: &mut Rng,
@@ -78,16 +76,17 @@ fn random_consistent_board(
     let mut board = [[false; SIZE]; SIZE];
     let mut ships = snapshot.remaining_ships.clone();
     rng.shuffle(&mut ships);
+    let size = snapshot.size as usize;
 
     for kind in ships {
-        if !place_random_ship(&mut board, kind, rng) {
+        if !place_random_ship(&mut board, kind, rng, size) {
             return None;
         }
     }
 
     // Checagem de consistência: cada célula com Acerto (Hit) deve estar coberta por um navio.
-    for row in 0..SIZE {
-        for col in 0..SIZE {
+    for row in 0..size {
+        for col in 0..size {
             if matches!(snapshot.cells[row][col], Some(AttackResult::Hit)) {
                 if !board[row][col] {
                     return None;
@@ -107,16 +106,16 @@ fn random_consistent_board(
 
 /// Tenta posicionar um navio de tipo `kind` aleatoriamente no tabuleiro (`board`). Retorna `false` se nenhuma
 /// posição válida for encontrada após várias tentativas.
-fn place_random_ship(board: &mut [[bool; SIZE]; SIZE], kind: ShipKind, rng: &mut Rng) -> bool {
+fn place_random_ship(board: &mut [[bool; SIZE]; SIZE], kind: ShipKind, rng: &mut Rng, size_limit: usize) -> bool {
     let size = kind.size() as usize;
     const MAX_ATTEMPTS: usize = 200;
 
     for _ in 0..MAX_ATTEMPTS {
         let horizontal = rng.f32() < 0.5;
         let (max_col, max_row) = if horizontal {
-            (SIZE - size, SIZE - 1)
+            (size_limit.saturating_sub(size), size_limit.saturating_sub(1))
         } else {
-            (SIZE - 1, SIZE - size)
+            (size_limit.saturating_sub(1), size_limit.saturating_sub(size))
         };
 
         let col = rng.usize_below(max_col + 1);
@@ -127,7 +126,7 @@ fn place_random_ship(board: &mut [[bool; SIZE]; SIZE], kind: ShipKind, rng: &mut
             .map(|k| if horizontal { (row, col + k) } else { (row + k, col) })
             .collect();
 
-        if cells.iter().all(|&(r, c)| !board[r][c]) {
+        if cells.iter().all(|&(r, c)| r < SIZE && c < SIZE && !board[r][c]) {
             for (r, c) in cells {
                 board[r][c] = true;
             }
@@ -141,8 +140,9 @@ fn place_random_ship(board: &mut [[bool; SIZE]; SIZE], kind: ShipKind, rng: &mut
 pub fn best_target(heat: &[[f32; SIZE]; SIZE], snapshot: &BoardSnapshot) -> Option<Coordinate> {
     let mut best = None;
     let mut best_val = -1.0f32;
-    for row in 0..SIZE {
-        for col in 0..SIZE {
+    let size = snapshot.size as usize;
+    for row in 0..size {
+        for col in 0..size {
             let c = Coordinate::new_unchecked(col as u8, row as u8);
             if snapshot.is_unattacked(c) && heat[row][col] > best_val {
                 best_val = heat[row][col];
@@ -161,7 +161,7 @@ mod tests {
 
     #[test]
     fn monte_carlo_runs_without_panic() {
-        let snapshot = BoardSnapshot::new(vec![ShipKind::Destroyer, ShipKind::Cruiser]);
+        let snapshot = BoardSnapshot::new(10, vec![ShipKind::Destroyer, ShipKind::Cruiser]);
         let heat = run(&snapshot, 100);
         let total: f32 = heat.iter().flatten().sum();
         assert!(total > 0.0);
@@ -169,7 +169,7 @@ mod tests {
 
     #[test]
     fn monte_carlo_5000_sims_under_500ms() {
-        let snapshot = BoardSnapshot::new(vec![
+        let snapshot = BoardSnapshot::new(10, vec![
             ShipKind::Carrier,
             ShipKind::Battleship,
             ShipKind::Cruiser,

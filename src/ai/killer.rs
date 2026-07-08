@@ -73,7 +73,7 @@ mod tests {
     #[test]
     fn killer_always_picks_unattacked() {
         let mut ai = KillerAi::new(50); // poucas simulações para acelerar os testes
-        let snapshot = BoardSnapshot::new(vec![ShipKind::Destroyer]);
+        let snapshot = BoardSnapshot::new(10, vec![ShipKind::Destroyer]);
         let coord = ai.choose_attack(&snapshot);
         assert!(snapshot.is_unattacked(coord));
     }

@@ -7,7 +7,7 @@ use battle_naval::{
 
 fn monte_carlo_benchmark(c: &mut Criterion) {
     c.bench_function("monte_carlo::run (5000 simulations, full fleet)", |b| {
-        let snapshot = BoardSnapshot::new(vec![
+        let snapshot = BoardSnapshot::new(10, vec![
             ShipKind::Carrier,
             ShipKind::Battleship,
             ShipKind::Cruiser,

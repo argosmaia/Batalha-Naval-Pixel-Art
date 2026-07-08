@@ -86,8 +86,9 @@ impl AiStrategy for TheExperienceAi {
 
         let mut best = None;
         let mut best_val = -1.0f32;
-        for row in 0..SIZE {
-            for col in 0..SIZE {
+        let size = snapshot.size as usize;
+        for row in 0..size {
+            for col in 0..size {
                 let c = Coordinate::new_unchecked(col as u8, row as u8);
                 if snapshot.is_unattacked(c) && heat[row][col] > best_val {
                     best_val = heat[row][col];
@@ -139,7 +140,7 @@ mod tests {
     #[test]
     fn experience_ai_picks_unattacked() {
         let mut ai = TheExperienceAi::new();
-        let snapshot = BoardSnapshot::new(vec![ShipKind::Destroyer]);
+        let snapshot = BoardSnapshot::new(10, vec![ShipKind::Destroyer]);
         let coord = ai.choose_attack(&snapshot);
         assert!(snapshot.is_unattacked(coord));
     }

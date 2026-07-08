@@ -3,6 +3,8 @@
 //! A UI apenas **lê** o estado do jogo — ela nunca o modifica.
 //! Qualquer entrada do jogador é encaminhada para o módulo de entrada, sem processamento aqui.
 
+pub mod graphical;
+
 use crate::domain::{
     board::{Board, CellState},
     coordinate::BOARD_SIZE,

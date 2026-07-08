@@ -1,24 +1,7 @@
 //! Ponto de entrada (Entry point) — Batalha Naval.
 //!
 //! Inicializa todos os subsistemas e executa o loop de jogo.
-//! Nesta fase o jogo roda em modo terminal (sem janela gráfica),
-//! o que permite validação completa de todas as camadas sem a necessidade de um renderizador.
-//!
-//! # Diagrama de Arquitetura (fluxo de dependências)
-//! ```
-//!          main.rs
-//!              │
-//!     ┌────────┴────────┐
-//!     │ application/    │
-//!     │ GameService     │
-//!     └────────┬────────┘
-//!              │
-//!     ┌────────┴──────────────────┐
-//!     │ domain/ (pure Rust)       │
-//!     │ Board, Game, Ship, …      │
-//!     └───────────────────────────┘
-//! ```
-//! Gráficos, áudio, rede: injetados por meio de trait objects (ports).
+//! Pode rodar em modo terminal (com a flag --terminal / -t) ou gráfico (padrão).
 
 mod ai;
 mod animation;
@@ -45,6 +28,7 @@ use input::{InputEvent, InputSource, StdinInput};
 use persistence::{JsonHeatMapRepository, SqliteGameRepository};
 use ui::{TerminalUi, Ui};
 use utils::random::Rng;
+use assets::AssetManager;
 
 fn main() -> anyhow::Result<()> {
     // ── 1. Logs / Logging ──────────────────────────────────────────────────────
@@ -60,6 +44,38 @@ fn main() -> anyhow::Result<()> {
         Arc::new(SqliteGameRepository::new(conn));
     let _heat_map_repo = JsonHeatMapRepository::new(&settings.saves_dir);
 
+    // Verifica argumentos da linha de comando
+    let args: Vec<String> = std::env::args().collect();
+    let use_terminal = args.iter().any(|arg| arg == "--terminal" || arg == "-t");
+
+    if use_terminal {
+        run_terminal_mode(game_repo)?;
+    } else {
+        run_graphical_mode(game_repo)?;
+    }
+
+    Ok(())
+}
+
+fn run_graphical_mode(game_repo: Arc<dyn GameRepository>) -> anyhow::Result<()> {
+    log::info!("[Main] Iniciando modo gráfico...");
+    
+    // Carrega assets
+    let mut asset_manager = AssetManager::new();
+    let assets_path = std::path::Path::new("assets/animations");
+    if let Err(e) = asset_manager.load_all_assets(assets_path) {
+        log::error!("[Main] Falha ao carregar assets: {:?}", e);
+    }
+    
+    let event_loop = winit::event_loop::EventLoop::new()?;
+    let mut app = ui::graphical::GraphicalApp::new(Arc::new(asset_manager), game_repo);
+    event_loop.run_app(&mut app)?;
+    
+    Ok(())
+}
+
+fn run_terminal_mode(game_repo: Arc<dyn GameRepository>) -> anyhow::Result<()> {
+    log::info!("[Main] Iniciando modo terminal...");
     // ── 4. Notificador (terminal) / Notifier ───────────────────────────────────
     let notifier = Arc::new(NullNotifier);
 

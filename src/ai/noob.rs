@@ -52,7 +52,7 @@ mod tests {
     #[test]
     fn noob_always_picks_unattacked_cell() {
         let mut ai = NoobAi::new();
-        let snapshot = BoardSnapshot::new(vec![ShipKind::Destroyer]);
+        let snapshot = BoardSnapshot::new(10, vec![ShipKind::Destroyer]);
         let coord = ai.choose_attack(&snapshot);
         assert!(snapshot.is_unattacked(coord));
     }
