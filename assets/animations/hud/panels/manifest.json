@@ -1,0 +1,61 @@
+{
+  "asset": "panels",
+  "type": "hud",
+  "frame_count": 6,
+  "recommended_fps": 0,
+  "loop": false,
+  "anchor": "center",
+  "files": [
+    "panel_small.png",
+    "panel_medium.png",
+    "panel_large.png",
+    "panel_combat_log.png",
+    "panel_fleet_status.png",
+    "panel_player_status.png"
+  ],
+  "items": [
+    {
+      "file": "panel_small.png",
+      "size_px": {
+        "width": 256,
+        "height": 128
+      }
+    },
+    {
+      "file": "panel_medium.png",
+      "size_px": {
+        "width": 512,
+        "height": 256
+      }
+    },
+    {
+      "file": "panel_large.png",
+      "size_px": {
+        "width": 768,
+        "height": 512
+      }
+    },
+    {
+      "file": "panel_combat_log.png",
+      "size_px": {
+        "width": 512,
+        "height": 384
+      }
+    },
+    {
+      "file": "panel_fleet_status.png",
+      "size_px": {
+        "width": 384,
+        "height": 512
+      }
+    },
+    {
+      "file": "panel_player_status.png",
+      "size_px": {
+        "width": 384,
+        "height": 192
+      }
+    }
+  ],
+  "usage": "Painéis metálicos sem texto para o jogo preencher com informações via código."
+}

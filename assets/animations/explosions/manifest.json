@@ -1,0 +1,199 @@
+{
+  "package": "explosions",
+  "type": "asset_group",
+  "tile_size_px": 64,
+  "transparent_background": true,
+  "subfolders": {
+    "explosion_small_1x1": "explosion_small_1x1/manifest.json",
+    "explosion_medium_2x2": "explosion_medium_2x2/manifest.json",
+    "explosion_large_3x3": "explosion_large_3x3/manifest.json",
+    "atomic_blast_5x5": "atomic_blast_5x5/manifest.json"
+  },
+  "assets": [
+    {
+      "asset": "explosion_small_1x1",
+      "type": "animation",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 18,
+      "recommended_fps": 24,
+      "loop": false,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "explosion_small_1x1_01.png",
+        "explosion_small_1x1_02.png",
+        "explosion_small_1x1_03.png",
+        "explosion_small_1x1_04.png",
+        "explosion_small_1x1_05.png",
+        "explosion_small_1x1_06.png",
+        "explosion_small_1x1_07.png",
+        "explosion_small_1x1_08.png",
+        "explosion_small_1x1_09.png",
+        "explosion_small_1x1_10.png",
+        "explosion_small_1x1_11.png",
+        "explosion_small_1x1_12.png",
+        "explosion_small_1x1_13.png",
+        "explosion_small_1x1_14.png",
+        "explosion_small_1x1_15.png",
+        "explosion_small_1x1_16.png",
+        "explosion_small_1x1_17.png",
+        "explosion_small_1x1_18.png"
+      ],
+      "usage": "Explosão pequena de acerto comum em uma célula."
+    },
+    {
+      "asset": "explosion_medium_2x2",
+      "type": "animation",
+      "frame_size_px": {
+        "width": 128,
+        "height": 128
+      },
+      "frame_count": 24,
+      "recommended_fps": 24,
+      "loop": false,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 2,
+        "height": 2
+      },
+      "files": [
+        "explosion_medium_2x2_01.png",
+        "explosion_medium_2x2_02.png",
+        "explosion_medium_2x2_03.png",
+        "explosion_medium_2x2_04.png",
+        "explosion_medium_2x2_05.png",
+        "explosion_medium_2x2_06.png",
+        "explosion_medium_2x2_07.png",
+        "explosion_medium_2x2_08.png",
+        "explosion_medium_2x2_09.png",
+        "explosion_medium_2x2_10.png",
+        "explosion_medium_2x2_11.png",
+        "explosion_medium_2x2_12.png",
+        "explosion_medium_2x2_13.png",
+        "explosion_medium_2x2_14.png",
+        "explosion_medium_2x2_15.png",
+        "explosion_medium_2x2_16.png",
+        "explosion_medium_2x2_17.png",
+        "explosion_medium_2x2_18.png",
+        "explosion_medium_2x2_19.png",
+        "explosion_medium_2x2_20.png",
+        "explosion_medium_2x2_21.png",
+        "explosion_medium_2x2_22.png",
+        "explosion_medium_2x2_23.png",
+        "explosion_medium_2x2_24.png"
+      ],
+      "usage": "Explosão média para bomba comum ou destruição parcial em 2x2 células."
+    },
+    {
+      "asset": "explosion_large_3x3",
+      "type": "animation",
+      "frame_size_px": {
+        "width": 192,
+        "height": 192
+      },
+      "frame_count": 30,
+      "recommended_fps": 24,
+      "loop": false,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 3,
+        "height": 3
+      },
+      "files": [
+        "explosion_large_3x3_01.png",
+        "explosion_large_3x3_02.png",
+        "explosion_large_3x3_03.png",
+        "explosion_large_3x3_04.png",
+        "explosion_large_3x3_05.png",
+        "explosion_large_3x3_06.png",
+        "explosion_large_3x3_07.png",
+        "explosion_large_3x3_08.png",
+        "explosion_large_3x3_09.png",
+        "explosion_large_3x3_10.png",
+        "explosion_large_3x3_11.png",
+        "explosion_large_3x3_12.png",
+        "explosion_large_3x3_13.png",
+        "explosion_large_3x3_14.png",
+        "explosion_large_3x3_15.png",
+        "explosion_large_3x3_16.png",
+        "explosion_large_3x3_17.png",
+        "explosion_large_3x3_18.png",
+        "explosion_large_3x3_19.png",
+        "explosion_large_3x3_20.png",
+        "explosion_large_3x3_21.png",
+        "explosion_large_3x3_22.png",
+        "explosion_large_3x3_23.png",
+        "explosion_large_3x3_24.png",
+        "explosion_large_3x3_25.png",
+        "explosion_large_3x3_26.png",
+        "explosion_large_3x3_27.png",
+        "explosion_large_3x3_28.png",
+        "explosion_large_3x3_29.png",
+        "explosion_large_3x3_30.png"
+      ],
+      "usage": "Explosão grande em 3x3 células com fogo, fumaça, onda de choque e fragmentos."
+    },
+    {
+      "asset": "atomic_blast_5x5",
+      "type": "animation",
+      "frame_size_px": {
+        "width": 320,
+        "height": 320
+      },
+      "frame_count": 36,
+      "recommended_fps": 30,
+      "loop": false,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 5,
+        "height": 5
+      },
+      "files": [
+        "atomic_blast_5x5_001.png",
+        "atomic_blast_5x5_002.png",
+        "atomic_blast_5x5_003.png",
+        "atomic_blast_5x5_004.png",
+        "atomic_blast_5x5_005.png",
+        "atomic_blast_5x5_006.png",
+        "atomic_blast_5x5_007.png",
+        "atomic_blast_5x5_008.png",
+        "atomic_blast_5x5_009.png",
+        "atomic_blast_5x5_010.png",
+        "atomic_blast_5x5_011.png",
+        "atomic_blast_5x5_012.png",
+        "atomic_blast_5x5_013.png",
+        "atomic_blast_5x5_014.png",
+        "atomic_blast_5x5_015.png",
+        "atomic_blast_5x5_016.png",
+        "atomic_blast_5x5_017.png",
+        "atomic_blast_5x5_018.png",
+        "atomic_blast_5x5_019.png",
+        "atomic_blast_5x5_020.png",
+        "atomic_blast_5x5_021.png",
+        "atomic_blast_5x5_022.png",
+        "atomic_blast_5x5_023.png",
+        "atomic_blast_5x5_024.png",
+        "atomic_blast_5x5_025.png",
+        "atomic_blast_5x5_026.png",
+        "atomic_blast_5x5_027.png",
+        "atomic_blast_5x5_028.png",
+        "atomic_blast_5x5_029.png",
+        "atomic_blast_5x5_030.png",
+        "atomic_blast_5x5_031.png",
+        "atomic_blast_5x5_032.png",
+        "atomic_blast_5x5_033.png",
+        "atomic_blast_5x5_034.png",
+        "atomic_blast_5x5_035.png",
+        "atomic_blast_5x5_036.png"
+      ],
+      "usage": "Explosão especial de área 5x5 para bomba atômica/cartucho especial."
+    }
+  ],
+  "usage": "Grupo de assets 'explosions' do pacote complementar de Batalha Naval."
+}

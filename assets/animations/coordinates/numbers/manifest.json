@@ -1,0 +1,39 @@
+{
+  "asset": "coordinate_numbers",
+  "type": "coordinate",
+  "frame_size_px": {
+    "width": 32,
+    "height": 32
+  },
+  "frame_count": 20,
+  "recommended_fps": 0,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "coord_1.png",
+    "coord_2.png",
+    "coord_3.png",
+    "coord_4.png",
+    "coord_5.png",
+    "coord_6.png",
+    "coord_7.png",
+    "coord_8.png",
+    "coord_9.png",
+    "coord_10.png",
+    "coord_11.png",
+    "coord_12.png",
+    "coord_13.png",
+    "coord_14.png",
+    "coord_15.png",
+    "coord_16.png",
+    "coord_17.png",
+    "coord_18.png",
+    "coord_19.png",
+    "coord_20.png"
+  ],
+  "usage": "Sprites opcionais de números 1-20 para coordenadas do tabuleiro."
+}

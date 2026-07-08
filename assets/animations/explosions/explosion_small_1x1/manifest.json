@@ -1,0 +1,37 @@
+{
+  "asset": "explosion_small_1x1",
+  "type": "animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 18,
+  "recommended_fps": 24,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "explosion_small_1x1_01.png",
+    "explosion_small_1x1_02.png",
+    "explosion_small_1x1_03.png",
+    "explosion_small_1x1_04.png",
+    "explosion_small_1x1_05.png",
+    "explosion_small_1x1_06.png",
+    "explosion_small_1x1_07.png",
+    "explosion_small_1x1_08.png",
+    "explosion_small_1x1_09.png",
+    "explosion_small_1x1_10.png",
+    "explosion_small_1x1_11.png",
+    "explosion_small_1x1_12.png",
+    "explosion_small_1x1_13.png",
+    "explosion_small_1x1_14.png",
+    "explosion_small_1x1_15.png",
+    "explosion_small_1x1_16.png",
+    "explosion_small_1x1_17.png",
+    "explosion_small_1x1_18.png"
+  ],
+  "usage": "Explosão pequena de acerto comum em uma célula."
+}

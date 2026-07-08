@@ -1,0 +1,27 @@
+{
+  "asset": "snap_indicator",
+  "type": "animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 8,
+  "recommended_fps": 18,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "snap_indicator_01.png",
+    "snap_indicator_02.png",
+    "snap_indicator_03.png",
+    "snap_indicator_04.png",
+    "snap_indicator_05.png",
+    "snap_indicator_06.png",
+    "snap_indicator_07.png",
+    "snap_indicator_08.png"
+  ],
+  "usage": "Tocar quando o navio encaixar na grade."
+}

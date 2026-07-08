@@ -1,0 +1,31 @@
+{
+  "asset": "rotation_arrow",
+  "type": "animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 12,
+  "recommended_fps": 18,
+  "loop": true,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "rotation_arrow_01.png",
+    "rotation_arrow_02.png",
+    "rotation_arrow_03.png",
+    "rotation_arrow_04.png",
+    "rotation_arrow_05.png",
+    "rotation_arrow_06.png",
+    "rotation_arrow_07.png",
+    "rotation_arrow_08.png",
+    "rotation_arrow_09.png",
+    "rotation_arrow_10.png",
+    "rotation_arrow_11.png",
+    "rotation_arrow_12.png"
+  ],
+  "usage": "Ícone animado de rotação horizontal/vertical no posicionamento."
+}

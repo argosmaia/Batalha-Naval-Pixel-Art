@@ -1,0 +1,27 @@
+{
+  "asset": "placement_valid",
+  "type": "overlay_animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 8,
+  "recommended_fps": 12,
+  "loop": true,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "placement_valid_01.png",
+    "placement_valid_02.png",
+    "placement_valid_03.png",
+    "placement_valid_04.png",
+    "placement_valid_05.png",
+    "placement_valid_06.png",
+    "placement_valid_07.png",
+    "placement_valid_08.png"
+  ],
+  "usage": "Sobrepor em células onde o posicionamento do navio é permitido."
+}

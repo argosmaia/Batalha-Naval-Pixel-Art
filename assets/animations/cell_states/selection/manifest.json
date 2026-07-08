@@ -1,0 +1,27 @@
+{
+  "asset": "selection",
+  "type": "overlay_animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 8,
+  "recommended_fps": 12,
+  "loop": true,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "selection_frame_01.png",
+    "selection_frame_02.png",
+    "selection_frame_03.png",
+    "selection_frame_04.png",
+    "selection_frame_05.png",
+    "selection_frame_06.png",
+    "selection_frame_07.png",
+    "selection_frame_08.png"
+  ],
+  "usage": "Renderizar sobre a célula selecionada com pulso tático ciano."
+}

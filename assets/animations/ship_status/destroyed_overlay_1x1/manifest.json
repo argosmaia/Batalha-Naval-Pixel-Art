@@ -1,0 +1,25 @@
+{
+  "asset": "destroyed_overlay_1x1",
+  "type": "overlay",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 6,
+  "recommended_fps": 0,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "destroyed_overlay_1x1_01.png",
+    "destroyed_overlay_1x1_02.png",
+    "destroyed_overlay_1x1_03.png",
+    "destroyed_overlay_1x1_04.png",
+    "destroyed_overlay_1x1_05.png",
+    "destroyed_overlay_1x1_06.png"
+  ],
+  "usage": "Variações estáticas de metal queimado/destruído para aplicar sobre seções de navio."
+}

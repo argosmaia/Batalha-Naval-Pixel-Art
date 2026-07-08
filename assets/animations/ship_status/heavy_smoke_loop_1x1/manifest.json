@@ -1,0 +1,39 @@
+{
+  "asset": "heavy_smoke_loop_1x1",
+  "type": "animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 20,
+  "recommended_fps": 12,
+  "loop": true,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "heavy_smoke_loop_1x1_01.png",
+    "heavy_smoke_loop_1x1_02.png",
+    "heavy_smoke_loop_1x1_03.png",
+    "heavy_smoke_loop_1x1_04.png",
+    "heavy_smoke_loop_1x1_05.png",
+    "heavy_smoke_loop_1x1_06.png",
+    "heavy_smoke_loop_1x1_07.png",
+    "heavy_smoke_loop_1x1_08.png",
+    "heavy_smoke_loop_1x1_09.png",
+    "heavy_smoke_loop_1x1_10.png",
+    "heavy_smoke_loop_1x1_11.png",
+    "heavy_smoke_loop_1x1_12.png",
+    "heavy_smoke_loop_1x1_13.png",
+    "heavy_smoke_loop_1x1_14.png",
+    "heavy_smoke_loop_1x1_15.png",
+    "heavy_smoke_loop_1x1_16.png",
+    "heavy_smoke_loop_1x1_17.png",
+    "heavy_smoke_loop_1x1_18.png",
+    "heavy_smoke_loop_1x1_19.png",
+    "heavy_smoke_loop_1x1_20.png"
+  ],
+  "usage": "Loop de fumaça pesada para navio quase destruído."
+}

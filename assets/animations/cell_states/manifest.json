@@ -1,0 +1,205 @@
+{
+  "package": "cell_states",
+  "type": "asset_group",
+  "tile_size_px": 64,
+  "transparent_background": true,
+  "subfolders": {
+    "selection": "selection/manifest.json",
+    "targeting": "targeting/manifest.json",
+    "placement_valid": "placement_valid/manifest.json",
+    "placement_invalid": "placement_invalid/manifest.json",
+    "blocked": "blocked/manifest.json",
+    "hover": "hover/manifest.json",
+    "confirmed": "confirmed/manifest.json"
+  },
+  "assets": [
+    {
+      "asset": "selection",
+      "type": "overlay_animation",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 8,
+      "recommended_fps": 12,
+      "loop": true,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "selection_frame_01.png",
+        "selection_frame_02.png",
+        "selection_frame_03.png",
+        "selection_frame_04.png",
+        "selection_frame_05.png",
+        "selection_frame_06.png",
+        "selection_frame_07.png",
+        "selection_frame_08.png"
+      ],
+      "usage": "Renderizar sobre a célula selecionada com pulso tático ciano."
+    },
+    {
+      "asset": "targeting_reticle",
+      "type": "overlay_animation",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 12,
+      "recommended_fps": 18,
+      "loop": true,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "targeting_reticle_01.png",
+        "targeting_reticle_02.png",
+        "targeting_reticle_03.png",
+        "targeting_reticle_04.png",
+        "targeting_reticle_05.png",
+        "targeting_reticle_06.png",
+        "targeting_reticle_07.png",
+        "targeting_reticle_08.png",
+        "targeting_reticle_09.png",
+        "targeting_reticle_10.png",
+        "targeting_reticle_11.png",
+        "targeting_reticle_12.png"
+      ],
+      "usage": "Mira naval animada para célula marcada como alvo de ataque."
+    },
+    {
+      "asset": "placement_valid",
+      "type": "overlay_animation",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 8,
+      "recommended_fps": 12,
+      "loop": true,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "placement_valid_01.png",
+        "placement_valid_02.png",
+        "placement_valid_03.png",
+        "placement_valid_04.png",
+        "placement_valid_05.png",
+        "placement_valid_06.png",
+        "placement_valid_07.png",
+        "placement_valid_08.png"
+      ],
+      "usage": "Sobrepor em células onde o posicionamento do navio é permitido."
+    },
+    {
+      "asset": "placement_invalid",
+      "type": "overlay_animation",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 8,
+      "recommended_fps": 12,
+      "loop": true,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "placement_invalid_01.png",
+        "placement_invalid_02.png",
+        "placement_invalid_03.png",
+        "placement_invalid_04.png",
+        "placement_invalid_05.png",
+        "placement_invalid_06.png",
+        "placement_invalid_07.png",
+        "placement_invalid_08.png"
+      ],
+      "usage": "Sobrepor em células onde o posicionamento do navio é inválido."
+    },
+    {
+      "asset": "blocked_zone",
+      "type": "overlay",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 4,
+      "recommended_fps": 0,
+      "loop": false,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "blocked_zone_01.png",
+        "blocked_zone_02.png",
+        "blocked_zone_03.png",
+        "blocked_zone_04.png"
+      ],
+      "usage": "Variações estáticas para áreas bloqueadas ou indisponíveis do tabuleiro."
+    },
+    {
+      "asset": "hover_cell",
+      "type": "overlay_animation",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 6,
+      "recommended_fps": 12,
+      "loop": true,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "hover_cell_01.png",
+        "hover_cell_02.png",
+        "hover_cell_03.png",
+        "hover_cell_04.png",
+        "hover_cell_05.png",
+        "hover_cell_06.png"
+      ],
+      "usage": "Highlight sutil para célula sob o cursor."
+    },
+    {
+      "asset": "confirmed_cell",
+      "type": "overlay_animation",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 8,
+      "recommended_fps": 18,
+      "loop": false,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "confirmed_cell_01.png",
+        "confirmed_cell_02.png",
+        "confirmed_cell_03.png",
+        "confirmed_cell_04.png",
+        "confirmed_cell_05.png",
+        "confirmed_cell_06.png",
+        "confirmed_cell_07.png",
+        "confirmed_cell_08.png"
+      ],
+      "usage": "Tocar uma vez quando uma ação de célula for confirmada."
+    }
+  ],
+  "usage": "Grupo de assets 'cell_states' do pacote complementar de Batalha Naval."
+}

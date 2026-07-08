@@ -1,0 +1,33 @@
+{
+  "asset": "icons",
+  "type": "icon",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 14,
+  "recommended_fps": 0,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "icon_attack.png",
+    "icon_radar.png",
+    "icon_bomb.png",
+    "icon_rotate.png",
+    "icon_confirm.png",
+    "icon_cancel.png",
+    "icon_ship.png",
+    "icon_water_miss.png",
+    "icon_hit.png",
+    "icon_destroyed.png",
+    "icon_turn.png",
+    "icon_timer.png",
+    "icon_team.png",
+    "icon_cpu.png"
+  ],
+  "usage": "Ícones básicos de HUD em pixel art naval, sem texto."
+}

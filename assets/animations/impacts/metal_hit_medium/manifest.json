@@ -1,0 +1,35 @@
+{
+  "asset": "metal_hit_medium",
+  "type": "animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 16,
+  "recommended_fps": 24,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "metal_hit_medium_01.png",
+    "metal_hit_medium_02.png",
+    "metal_hit_medium_03.png",
+    "metal_hit_medium_04.png",
+    "metal_hit_medium_05.png",
+    "metal_hit_medium_06.png",
+    "metal_hit_medium_07.png",
+    "metal_hit_medium_08.png",
+    "metal_hit_medium_09.png",
+    "metal_hit_medium_10.png",
+    "metal_hit_medium_11.png",
+    "metal_hit_medium_12.png",
+    "metal_hit_medium_13.png",
+    "metal_hit_medium_14.png",
+    "metal_hit_medium_15.png",
+    "metal_hit_medium_16.png"
+  ],
+  "usage": "Impacto médio com faíscas, fragmentos e fumaça inicial."
+}

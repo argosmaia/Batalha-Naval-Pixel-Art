@@ -1,0 +1,143 @@
+{
+  "asset": "ocean_parallax_layers",
+  "description": "Camadas separadas para composição parallax de oceano tático naval.",
+  "size_px": [
+    896,
+    896
+  ],
+  "grid": {
+    "columns": 10,
+    "rows": 10,
+    "cell_size_px": 64,
+    "origin_px": [
+      128,
+      128
+    ],
+    "area_px": [
+      640,
+      640
+    ]
+  },
+  "layers": [
+    {
+      "order": 0,
+      "id": "ocean_depth_background",
+      "file": "ocean_depth_background.png",
+      "alpha": "opaque",
+      "movement": {
+        "x_px_per_sec": 0,
+        "y_px_per_sec": 0
+      }
+    },
+    {
+      "order": 1,
+      "id": "ocean_mid_currents",
+      "file": "ocean_mid_currents.png",
+      "alpha": "transparent",
+      "movement": {
+        "x_px_per_sec": -3,
+        "y_px_per_sec": 1
+      }
+    },
+    {
+      "order": 2,
+      "id": "ocean_surface_highlights",
+      "file": "ocean_surface_highlights.png",
+      "alpha": "transparent",
+      "movement": {
+        "x_px_per_sec": 2,
+        "y_px_per_sec": -2
+      }
+    },
+    {
+      "order": 3,
+      "id": "ocean_foam_details",
+      "file": "ocean_foam_details.png",
+      "alpha": "transparent",
+      "movement": {
+        "x_px_per_sec": 1,
+        "y_px_per_sec": 0
+      }
+    },
+    {
+      "order": 8,
+      "id": "ocean_tactical_grid",
+      "file": "ocean_tactical_grid.png",
+      "alpha": "transparent",
+      "movement": {
+        "x_px_per_sec": 0,
+        "y_px_per_sec": 0
+      }
+    },
+    {
+      "order": 9,
+      "id": "ocean_fog_overlay",
+      "file": "ocean_fog_overlay.png",
+      "alpha": "transparent",
+      "movement": {
+        "x_px_per_sec": 0.5,
+        "y_px_per_sec": 0.25
+      }
+    },
+    {
+      "order": 9,
+      "id": "ocean_vignette_depth",
+      "file": "ocean_vignette_depth.png",
+      "alpha": "transparent",
+      "movement": {
+        "x_px_per_sec": 0,
+        "y_px_per_sec": 0
+      }
+    }
+  ],
+  "render_stack_reference": [
+    {
+      "order": 0,
+      "id": "ocean_depth_background"
+    },
+    {
+      "order": 1,
+      "id": "ocean_mid_currents"
+    },
+    {
+      "order": 2,
+      "id": "ocean_surface_highlights"
+    },
+    {
+      "order": 3,
+      "id": "water_animation"
+    },
+    {
+      "order": 4,
+      "id": "map_base_details"
+    },
+    {
+      "order": 5,
+      "id": "ships_hidden_or_visible"
+    },
+    {
+      "order": 6,
+      "id": "hit_miss_markers"
+    },
+    {
+      "order": 7,
+      "id": "explosions_radar_effects"
+    },
+    {
+      "order": 8,
+      "id": "tactical_grid"
+    },
+    {
+      "order": 9,
+      "id": "fog_reveal_mask"
+    },
+    {
+      "order": 10,
+      "id": "coordinate_labels_drawn_by_rust"
+    },
+    {
+      "order": 11,
+      "id": "hud"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "asset": "smoke_loop_1x1",
+  "type": "animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 16,
+  "recommended_fps": 12,
+  "loop": true,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "smoke_loop_1x1_01.png",
+    "smoke_loop_1x1_02.png",
+    "smoke_loop_1x1_03.png",
+    "smoke_loop_1x1_04.png",
+    "smoke_loop_1x1_05.png",
+    "smoke_loop_1x1_06.png",
+    "smoke_loop_1x1_07.png",
+    "smoke_loop_1x1_08.png",
+    "smoke_loop_1x1_09.png",
+    "smoke_loop_1x1_10.png",
+    "smoke_loop_1x1_11.png",
+    "smoke_loop_1x1_12.png",
+    "smoke_loop_1x1_13.png",
+    "smoke_loop_1x1_14.png",
+    "smoke_loop_1x1_15.png",
+    "smoke_loop_1x1_16.png"
+  ],
+  "usage": "Loop de fumaça leve para seção de navio danificada."
+}

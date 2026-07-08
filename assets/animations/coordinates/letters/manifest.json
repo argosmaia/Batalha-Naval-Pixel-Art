@@ -1,0 +1,39 @@
+{
+  "asset": "coordinate_letters",
+  "type": "coordinate",
+  "frame_size_px": {
+    "width": 32,
+    "height": 32
+  },
+  "frame_count": 20,
+  "recommended_fps": 0,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "coord_A.png",
+    "coord_B.png",
+    "coord_C.png",
+    "coord_D.png",
+    "coord_E.png",
+    "coord_F.png",
+    "coord_G.png",
+    "coord_H.png",
+    "coord_I.png",
+    "coord_J.png",
+    "coord_K.png",
+    "coord_L.png",
+    "coord_M.png",
+    "coord_N.png",
+    "coord_O.png",
+    "coord_P.png",
+    "coord_Q.png",
+    "coord_R.png",
+    "coord_S.png",
+    "coord_T.png"
+  ],
+  "usage": "Sprites opcionais de letras A-T para coordenadas do tabuleiro."
+}

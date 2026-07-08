@@ -1,0 +1,27 @@
+{
+  "asset": "invalid_cross",
+  "type": "overlay_animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 8,
+  "recommended_fps": 12,
+  "loop": true,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "invalid_cross_01.png",
+    "invalid_cross_02.png",
+    "invalid_cross_03.png",
+    "invalid_cross_04.png",
+    "invalid_cross_05.png",
+    "invalid_cross_06.png",
+    "invalid_cross_07.png",
+    "invalid_cross_08.png"
+  ],
+  "usage": "X vermelho translúcido para posição inválida de navio."
+}

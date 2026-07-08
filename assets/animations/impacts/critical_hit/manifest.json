@@ -1,0 +1,39 @@
+{
+  "asset": "critical_hit",
+  "type": "animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 20,
+  "recommended_fps": 24,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "critical_hit_01.png",
+    "critical_hit_02.png",
+    "critical_hit_03.png",
+    "critical_hit_04.png",
+    "critical_hit_05.png",
+    "critical_hit_06.png",
+    "critical_hit_07.png",
+    "critical_hit_08.png",
+    "critical_hit_09.png",
+    "critical_hit_10.png",
+    "critical_hit_11.png",
+    "critical_hit_12.png",
+    "critical_hit_13.png",
+    "critical_hit_14.png",
+    "critical_hit_15.png",
+    "critical_hit_16.png",
+    "critical_hit_17.png",
+    "critical_hit_18.png",
+    "critical_hit_19.png",
+    "critical_hit_20.png"
+  ],
+  "usage": "Impacto crítico de uma célula com flash, fogo curto e fumaça."
+}

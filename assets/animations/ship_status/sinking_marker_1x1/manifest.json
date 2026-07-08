@@ -1,0 +1,43 @@
+{
+  "asset": "sinking_marker_1x1",
+  "type": "animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 24,
+  "recommended_fps": 18,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "sinking_marker_1x1_01.png",
+    "sinking_marker_1x1_02.png",
+    "sinking_marker_1x1_03.png",
+    "sinking_marker_1x1_04.png",
+    "sinking_marker_1x1_05.png",
+    "sinking_marker_1x1_06.png",
+    "sinking_marker_1x1_07.png",
+    "sinking_marker_1x1_08.png",
+    "sinking_marker_1x1_09.png",
+    "sinking_marker_1x1_10.png",
+    "sinking_marker_1x1_11.png",
+    "sinking_marker_1x1_12.png",
+    "sinking_marker_1x1_13.png",
+    "sinking_marker_1x1_14.png",
+    "sinking_marker_1x1_15.png",
+    "sinking_marker_1x1_16.png",
+    "sinking_marker_1x1_17.png",
+    "sinking_marker_1x1_18.png",
+    "sinking_marker_1x1_19.png",
+    "sinking_marker_1x1_20.png",
+    "sinking_marker_1x1_21.png",
+    "sinking_marker_1x1_22.png",
+    "sinking_marker_1x1_23.png",
+    "sinking_marker_1x1_24.png"
+  ],
+  "usage": "Indicador de célula de navio afundando com bolhas, ondas e fragmentos."
+}

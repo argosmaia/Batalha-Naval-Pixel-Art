@@ -1,0 +1,469 @@
+{
+  "asset": "water_tiles",
+  "description": "32 tiles individuais de água 64x64 para Batalha Naval em pixel art retrô.",
+  "tile_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "count": 32,
+  "format": "png",
+  "spritesheet": false,
+  "seamless": "seamless_or_quasi_seamless_edges",
+  "transparent_background": false,
+  "render_notes": {
+    "perspective": "top_down",
+    "contains_grid": false,
+    "contains_text": false,
+    "contains_ships": false
+  },
+  "tiles": [
+    {
+      "index": 0,
+      "file": "water_tile_00.png",
+      "variant": "agua_profunda_azul_escura",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 1,
+      "file": "water_tile_01.png",
+      "variant": "agua_media_azul_petroleo",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 2,
+      "file": "water_tile_02.png",
+      "variant": "agua_rasa_levemente_mais_clara",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 3,
+      "file": "water_tile_03.png",
+      "variant": "agua_com_pequenas_ondas",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 4,
+      "file": "water_tile_04.png",
+      "variant": "agua_com_corrente_suave_horizontal",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 5,
+      "file": "water_tile_05.png",
+      "variant": "agua_com_corrente_suave_vertical",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 6,
+      "file": "water_tile_06.png",
+      "variant": "agua_com_reflexo_discreto",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 7,
+      "file": "water_tile_07.png",
+      "variant": "agua_com_bolhas_pequenas",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 8,
+      "file": "water_tile_08.png",
+      "variant": "agua_com_sombra_de_profundidade",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 9,
+      "file": "water_tile_09.png",
+      "variant": "agua_com_leve_brilho_ciano",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 10,
+      "file": "water_tile_10.png",
+      "variant": "agua_calma",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 11,
+      "file": "water_tile_11.png",
+      "variant": "agua_levemente_turbulenta",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 12,
+      "file": "water_tile_12.png",
+      "variant": "agua_com_ruido_tatico_discreto",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 13,
+      "file": "water_tile_13.png",
+      "variant": "agua_com_micro_ondas_diagonais",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 14,
+      "file": "water_tile_14.png",
+      "variant": "agua_com_detalhe_de_espuma_minima",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 15,
+      "file": "water_tile_15.png",
+      "variant": "agua_com_variacao_escura_no_canto",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 16,
+      "file": "water_tile_16.png",
+      "variant": "agua_com_variacao_clara_no_centro",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 17,
+      "file": "water_tile_17.png",
+      "variant": "agua_com_gradiente_de_profundidade",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 18,
+      "file": "water_tile_18.png",
+      "variant": "agua_com_sombra_submersa_muito_sutil",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 19,
+      "file": "water_tile_19.png",
+      "variant": "agua_com_pequenas_particulas_luminosas",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 20,
+      "file": "water_tile_20.png",
+      "variant": "agua_com_ondulacao_circular_quase_imperceptivel",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 21,
+      "file": "water_tile_21.png",
+      "variant": "agua_com_traco_de_corrente_maritima",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 22,
+      "file": "water_tile_22.png",
+      "variant": "agua_com_textura_oceanica_limpa",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 23,
+      "file": "water_tile_23.png",
+      "variant": "agua_com_reflexo_pixelado_suave",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 24,
+      "file": "water_tile_24.png",
+      "variant": "agua_profunda_quase_negra",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 25,
+      "file": "water_tile_25.png",
+      "variant": "agua_com_tom_esverdeado_discreto",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 26,
+      "file": "water_tile_26.png",
+      "variant": "agua_com_tom_azul_real",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 27,
+      "file": "water_tile_27.png",
+      "variant": "agua_com_rastro_leve_de_movimento",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 28,
+      "file": "water_tile_28.png",
+      "variant": "agua_com_brilho_de_superficie",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 29,
+      "file": "water_tile_29.png",
+      "variant": "agua_com_sombra_submarina_abstrata",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 30,
+      "file": "water_tile_30.png",
+      "variant": "agua_neutra_para_gameplay",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    },
+    {
+      "index": 31,
+      "file": "water_tile_31.png",
+      "variant": "agua_base_padrao",
+      "size_px": [
+        64,
+        64
+      ],
+      "grid_cells": [
+        1,
+        1
+      ],
+      "alpha": "opaque"
+    }
+  ]
+}

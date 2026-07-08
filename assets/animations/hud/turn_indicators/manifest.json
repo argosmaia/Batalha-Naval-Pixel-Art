@@ -1,0 +1,43 @@
+{
+  "asset": "turn_indicators",
+  "type": "hud_animation",
+  "frame_size_px": {
+    "width": 256,
+    "height": 64
+  },
+  "frame_count": 24,
+  "recommended_fps": 12,
+  "loop": true,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 4,
+    "height": 1
+  },
+  "files": [
+    "turn_indicator_01.png",
+    "turn_indicator_02.png",
+    "turn_indicator_03.png",
+    "turn_indicator_04.png",
+    "turn_indicator_05.png",
+    "turn_indicator_06.png",
+    "turn_indicator_07.png",
+    "turn_indicator_08.png",
+    "turn_indicator_09.png",
+    "turn_indicator_10.png",
+    "turn_indicator_11.png",
+    "turn_indicator_12.png",
+    "turn_warning_red_01.png",
+    "turn_warning_red_02.png",
+    "turn_warning_red_03.png",
+    "turn_warning_red_04.png",
+    "turn_warning_red_05.png",
+    "turn_warning_red_06.png",
+    "turn_warning_red_07.png",
+    "turn_warning_red_08.png",
+    "turn_warning_red_09.png",
+    "turn_warning_red_10.png",
+    "turn_warning_red_11.png",
+    "turn_warning_red_12.png"
+  ],
+  "usage": "Indicadores animados de turno normal e alerta vermelho/laranja, sem texto."
+}

@@ -1,0 +1,43 @@
+{
+  "asset": "alerts",
+  "type": "hud_animation",
+  "frame_size_px": {
+    "width": 512,
+    "height": 128
+  },
+  "frame_count": 24,
+  "recommended_fps": 12,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 8,
+    "height": 2
+  },
+  "files": [
+    "alert_success_01.png",
+    "alert_success_02.png",
+    "alert_success_03.png",
+    "alert_success_04.png",
+    "alert_success_05.png",
+    "alert_success_06.png",
+    "alert_success_07.png",
+    "alert_success_08.png",
+    "alert_warning_01.png",
+    "alert_warning_02.png",
+    "alert_warning_03.png",
+    "alert_warning_04.png",
+    "alert_warning_05.png",
+    "alert_warning_06.png",
+    "alert_warning_07.png",
+    "alert_warning_08.png",
+    "alert_danger_01.png",
+    "alert_danger_02.png",
+    "alert_danger_03.png",
+    "alert_danger_04.png",
+    "alert_danger_05.png",
+    "alert_danger_06.png",
+    "alert_danger_07.png",
+    "alert_danger_08.png"
+  ],
+  "usage": "Banners animados sem texto para sucesso, aviso e perigo; o texto é renderizado pelo jogo."
+}

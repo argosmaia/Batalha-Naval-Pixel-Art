@@ -1,0 +1,173 @@
+{
+  "asset_id": "map_2v2",
+  "description": "Mapa top-down em pixel art para modo Batalha Naval 2 vs 2, com um tabuleiro oceânico 20x20 sem texto e sem navios.",
+  "format": "png",
+  "style": {
+    "genre": "retro_pixel_art_64_bit",
+    "perspective": "top_down",
+    "theme": "naval_tactical_panel",
+    "no_text_inside_image": true,
+    "no_ships": true,
+    "no_attacks_or_fx": true
+  },
+  "canvas": {
+    "width_px": 1920,
+    "height_px": 1080,
+    "background": "transparent_outside_general_frame"
+  },
+  "grid": {
+    "columns": 20,
+    "rows": 20,
+    "tile_count": 400,
+    "tile_size_px": {
+      "width": 40,
+      "height": 40
+    },
+    "origin_px": {
+      "x": 560,
+      "y": 140
+    },
+    "size_px": {
+      "width": 800,
+      "height": 800
+    },
+    "coordinate_reserved_margin_px": {
+      "top": 40,
+      "left": 40
+    },
+    "cell_to_pixel_formula": {
+      "zero_based": "x = grid.origin_px.x + col * tile_size_px.width; y = grid.origin_px.y + row * tile_size_px.height",
+      "one_based": "x = grid.origin_px.x + (col - 1) * tile_size_px.width; y = grid.origin_px.y + (row - 1) * tile_size_px.height"
+    },
+    "recommended_runtime_coordinates": {
+      "columns": "A-T rendered by game code, not baked into PNG",
+      "rows": "1-20 rendered by game code, not baked into PNG"
+    }
+  },
+  "layout": {
+    "frame_rect_px": {
+      "x": 480,
+      "y": 60,
+      "width": 960,
+      "height": 960
+    },
+    "panel_rect_px": {
+      "x": 520,
+      "y": 100,
+      "width": 880,
+      "height": 880
+    },
+    "quadrants_for_2v2": [
+      {
+        "name": "sector_top_left",
+        "rows_zero_based": [
+          0,
+          9
+        ],
+        "cols_zero_based": [
+          0,
+          9
+        ],
+        "visual_difference": "subtle_deep_blue_tint"
+      },
+      {
+        "name": "sector_top_right",
+        "rows_zero_based": [
+          0,
+          9
+        ],
+        "cols_zero_based": [
+          10,
+          19
+        ],
+        "visual_difference": "subtle_cyan_petrol_tint"
+      },
+      {
+        "name": "sector_bottom_left",
+        "rows_zero_based": [
+          10,
+          19
+        ],
+        "cols_zero_based": [
+          0,
+          9
+        ],
+        "visual_difference": "subtle_dark_petrol_tint"
+      },
+      {
+        "name": "sector_bottom_right",
+        "rows_zero_based": [
+          10,
+          19
+        ],
+        "cols_zero_based": [
+          10,
+          19
+        ],
+        "visual_difference": "subtle_teal_shadow_tint"
+      }
+    ],
+    "central_split": {
+      "vertical_after_column_zero_based": 9,
+      "horizontal_after_row_zero_based": 9,
+      "purpose": "divisao visual discreta para modo 2v2, sem texto"
+    }
+  },
+  "files": {
+    "base": "map_2v2_base.png",
+    "layers": {
+      "water_panel": "layers/map_2v2_water_panel.png",
+      "grid_overlay": "layers/map_2v2_grid_overlay.png",
+      "metal_frame": "layers/map_2v2_metal_frame.png",
+      "cell_placement_guide": "layers/map_2v2_cell_placement_guide.png"
+    },
+    "water_tiles_directory": "tiles/water_20x20/",
+    "animation": {
+      "recommended_fps": 8,
+      "loop": true,
+      "full_map_frames": [
+        "animation/full_map_loop/map_2v2_ocean_loop_01.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_02.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_03.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_04.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_05.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_06.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_07.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_08.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_09.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_10.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_11.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_12.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_13.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_14.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_15.png",
+        "animation/full_map_loop/map_2v2_ocean_loop_16.png"
+      ],
+      "water_only_frames": [
+        "animation/water_only_loop/map_2v2_water_loop_01.png",
+        "animation/water_only_loop/map_2v2_water_loop_02.png",
+        "animation/water_only_loop/map_2v2_water_loop_03.png",
+        "animation/water_only_loop/map_2v2_water_loop_04.png",
+        "animation/water_only_loop/map_2v2_water_loop_05.png",
+        "animation/water_only_loop/map_2v2_water_loop_06.png",
+        "animation/water_only_loop/map_2v2_water_loop_07.png",
+        "animation/water_only_loop/map_2v2_water_loop_08.png",
+        "animation/water_only_loop/map_2v2_water_loop_09.png",
+        "animation/water_only_loop/map_2v2_water_loop_10.png",
+        "animation/water_only_loop/map_2v2_water_loop_11.png",
+        "animation/water_only_loop/map_2v2_water_loop_12.png",
+        "animation/water_only_loop/map_2v2_water_loop_13.png",
+        "animation/water_only_loop/map_2v2_water_loop_14.png",
+        "animation/water_only_loop/map_2v2_water_loop_15.png",
+        "animation/water_only_loop/map_2v2_water_loop_16.png"
+      ]
+    }
+  },
+  "rust_interpreter_notes": [
+    "Carregue map_2v2_base.png como textura de fundo estática quando não quiser animar a água.",
+    "Para água animada, use animation/full_map_loop/*.png como sequência completa ou use layers/map_2v2_grid_overlay.png e layers/map_2v2_metal_frame.png por cima de animation/water_only_loop/*.png.",
+    "Desenhe navios, bombas, radar e efeitos acima do mapa usando grid.origin_px e tile_size_px.",
+    "Não tente detectar células pela cor; use as coordenadas declaradas no manifest.",
+    "O PNG não contém letras, números, nomes de jogadores, HUD, botões, navios, tiros ou explosões."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "asset": "targeting_reticle",
+  "type": "overlay_animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 12,
+  "recommended_fps": 18,
+  "loop": true,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "targeting_reticle_01.png",
+    "targeting_reticle_02.png",
+    "targeting_reticle_03.png",
+    "targeting_reticle_04.png",
+    "targeting_reticle_05.png",
+    "targeting_reticle_06.png",
+    "targeting_reticle_07.png",
+    "targeting_reticle_08.png",
+    "targeting_reticle_09.png",
+    "targeting_reticle_10.png",
+    "targeting_reticle_11.png",
+    "targeting_reticle_12.png"
+  ],
+  "usage": "Mira naval animada para célula marcada como alvo de ataque."
+}

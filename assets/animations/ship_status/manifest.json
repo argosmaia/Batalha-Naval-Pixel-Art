@@ -1,0 +1,193 @@
+{
+  "package": "ship_status",
+  "type": "asset_group",
+  "tile_size_px": 64,
+  "transparent_background": true,
+  "subfolders": {
+    "fire_loop_1x1": "fire_loop_1x1/manifest.json",
+    "smoke_loop_1x1": "smoke_loop_1x1/manifest.json",
+    "heavy_smoke_loop_1x1": "heavy_smoke_loop_1x1/manifest.json",
+    "sinking_marker_1x1": "sinking_marker_1x1/manifest.json",
+    "destroyed_overlay_1x1": "destroyed_overlay_1x1/manifest.json"
+  },
+  "assets": [
+    {
+      "asset": "fire_loop_1x1",
+      "type": "animation",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 16,
+      "recommended_fps": 16,
+      "loop": true,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "fire_loop_1x1_01.png",
+        "fire_loop_1x1_02.png",
+        "fire_loop_1x1_03.png",
+        "fire_loop_1x1_04.png",
+        "fire_loop_1x1_05.png",
+        "fire_loop_1x1_06.png",
+        "fire_loop_1x1_07.png",
+        "fire_loop_1x1_08.png",
+        "fire_loop_1x1_09.png",
+        "fire_loop_1x1_10.png",
+        "fire_loop_1x1_11.png",
+        "fire_loop_1x1_12.png",
+        "fire_loop_1x1_13.png",
+        "fire_loop_1x1_14.png",
+        "fire_loop_1x1_15.png",
+        "fire_loop_1x1_16.png"
+      ],
+      "usage": "Loop de fogo pequeno sobre célula de navio danificada."
+    },
+    {
+      "asset": "smoke_loop_1x1",
+      "type": "animation",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 16,
+      "recommended_fps": 12,
+      "loop": true,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "smoke_loop_1x1_01.png",
+        "smoke_loop_1x1_02.png",
+        "smoke_loop_1x1_03.png",
+        "smoke_loop_1x1_04.png",
+        "smoke_loop_1x1_05.png",
+        "smoke_loop_1x1_06.png",
+        "smoke_loop_1x1_07.png",
+        "smoke_loop_1x1_08.png",
+        "smoke_loop_1x1_09.png",
+        "smoke_loop_1x1_10.png",
+        "smoke_loop_1x1_11.png",
+        "smoke_loop_1x1_12.png",
+        "smoke_loop_1x1_13.png",
+        "smoke_loop_1x1_14.png",
+        "smoke_loop_1x1_15.png",
+        "smoke_loop_1x1_16.png"
+      ],
+      "usage": "Loop de fumaça leve para seção de navio danificada."
+    },
+    {
+      "asset": "heavy_smoke_loop_1x1",
+      "type": "animation",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 20,
+      "recommended_fps": 12,
+      "loop": true,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "heavy_smoke_loop_1x1_01.png",
+        "heavy_smoke_loop_1x1_02.png",
+        "heavy_smoke_loop_1x1_03.png",
+        "heavy_smoke_loop_1x1_04.png",
+        "heavy_smoke_loop_1x1_05.png",
+        "heavy_smoke_loop_1x1_06.png",
+        "heavy_smoke_loop_1x1_07.png",
+        "heavy_smoke_loop_1x1_08.png",
+        "heavy_smoke_loop_1x1_09.png",
+        "heavy_smoke_loop_1x1_10.png",
+        "heavy_smoke_loop_1x1_11.png",
+        "heavy_smoke_loop_1x1_12.png",
+        "heavy_smoke_loop_1x1_13.png",
+        "heavy_smoke_loop_1x1_14.png",
+        "heavy_smoke_loop_1x1_15.png",
+        "heavy_smoke_loop_1x1_16.png",
+        "heavy_smoke_loop_1x1_17.png",
+        "heavy_smoke_loop_1x1_18.png",
+        "heavy_smoke_loop_1x1_19.png",
+        "heavy_smoke_loop_1x1_20.png"
+      ],
+      "usage": "Loop de fumaça pesada para navio quase destruído."
+    },
+    {
+      "asset": "sinking_marker_1x1",
+      "type": "animation",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 24,
+      "recommended_fps": 18,
+      "loop": false,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "sinking_marker_1x1_01.png",
+        "sinking_marker_1x1_02.png",
+        "sinking_marker_1x1_03.png",
+        "sinking_marker_1x1_04.png",
+        "sinking_marker_1x1_05.png",
+        "sinking_marker_1x1_06.png",
+        "sinking_marker_1x1_07.png",
+        "sinking_marker_1x1_08.png",
+        "sinking_marker_1x1_09.png",
+        "sinking_marker_1x1_10.png",
+        "sinking_marker_1x1_11.png",
+        "sinking_marker_1x1_12.png",
+        "sinking_marker_1x1_13.png",
+        "sinking_marker_1x1_14.png",
+        "sinking_marker_1x1_15.png",
+        "sinking_marker_1x1_16.png",
+        "sinking_marker_1x1_17.png",
+        "sinking_marker_1x1_18.png",
+        "sinking_marker_1x1_19.png",
+        "sinking_marker_1x1_20.png",
+        "sinking_marker_1x1_21.png",
+        "sinking_marker_1x1_22.png",
+        "sinking_marker_1x1_23.png",
+        "sinking_marker_1x1_24.png"
+      ],
+      "usage": "Indicador de célula de navio afundando com bolhas, ondas e fragmentos."
+    },
+    {
+      "asset": "destroyed_overlay_1x1",
+      "type": "overlay",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 6,
+      "recommended_fps": 0,
+      "loop": false,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "destroyed_overlay_1x1_01.png",
+        "destroyed_overlay_1x1_02.png",
+        "destroyed_overlay_1x1_03.png",
+        "destroyed_overlay_1x1_04.png",
+        "destroyed_overlay_1x1_05.png",
+        "destroyed_overlay_1x1_06.png"
+      ],
+      "usage": "Variações estáticas de metal queimado/destruído para aplicar sobre seções de navio."
+    }
+  ],
+  "usage": "Grupo de assets 'ship_status' do pacote complementar de Batalha Naval."
+}

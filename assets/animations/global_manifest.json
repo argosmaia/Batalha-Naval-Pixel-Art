@@ -1,0 +1,35 @@
+{
+  "project": "batalha_naval",
+  "package": "assets_complementares",
+  "tile_size_px": 64,
+  "style": "pixel_art_retro_top_down",
+  "transparent_background": true,
+  "folders": {
+    "cell_states": "cell_states/manifest.json",
+    "impacts": "impacts/manifest.json",
+    "explosions": "explosions/manifest.json",
+    "ship_status": "ship_status/manifest.json",
+    "placement": "placement/manifest.json",
+    "hud": "hud/manifest.json",
+    "coordinates": "coordinates/manifest.json"
+  },
+  "notes_for_game_interpreter": {
+    "render_order": [
+      "water_or_map",
+      "ship_sprite",
+      "ship_status_overlay",
+      "cell_state_overlay",
+      "impact_or_explosion",
+      "hud"
+    ],
+    "animation_policy": "All animations use individual PNG frames, ordered exactly as listed in each manifest.",
+    "grid_policy": "All board effects align to a 64x64 px grid and use center anchoring unless stated otherwise.",
+    "no_spritesheets": true,
+    "recommended_runtime_behavior": {
+      "one_shot_effects": "Play once, remove the entity when the final frame finishes.",
+      "loop_effects": "Cycle frames in manifest order; never interpolate frame positions.",
+      "hud_text": "Render all button, alert, and panel labels by code, not from the PNG assets.",
+      "grid_alignment": "Place 1x1 effects at the target cell center; place multi-cell effects centered over their affected area."
+    }
+  }
+}

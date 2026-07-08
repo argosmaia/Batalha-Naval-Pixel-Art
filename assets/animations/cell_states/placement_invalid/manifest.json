@@ -1,0 +1,27 @@
+{
+  "asset": "placement_invalid",
+  "type": "overlay_animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 8,
+  "recommended_fps": 12,
+  "loop": true,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "placement_invalid_01.png",
+    "placement_invalid_02.png",
+    "placement_invalid_03.png",
+    "placement_invalid_04.png",
+    "placement_invalid_05.png",
+    "placement_invalid_06.png",
+    "placement_invalid_07.png",
+    "placement_invalid_08.png"
+  ],
+  "usage": "Sobrepor em células onde o posicionamento do navio é inválido."
+}

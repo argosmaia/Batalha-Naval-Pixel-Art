@@ -1,0 +1,27 @@
+{
+  "asset": "confirmed_cell",
+  "type": "overlay_animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 8,
+  "recommended_fps": 18,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "confirmed_cell_01.png",
+    "confirmed_cell_02.png",
+    "confirmed_cell_03.png",
+    "confirmed_cell_04.png",
+    "confirmed_cell_05.png",
+    "confirmed_cell_06.png",
+    "confirmed_cell_07.png",
+    "confirmed_cell_08.png"
+  ],
+  "usage": "Tocar uma vez quando uma ação de célula for confirmada."
+}

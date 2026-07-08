@@ -1,0 +1,23 @@
+{
+  "asset": "blocked_zone",
+  "type": "overlay",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 4,
+  "recommended_fps": 0,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "blocked_zone_01.png",
+    "blocked_zone_02.png",
+    "blocked_zone_03.png",
+    "blocked_zone_04.png"
+  ],
+  "usage": "Variações estáticas para áreas bloqueadas ou indisponíveis do tabuleiro."
+}

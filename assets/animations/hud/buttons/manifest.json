@@ -1,0 +1,133 @@
+{
+  "asset": "buttons",
+  "type": "hud",
+  "frame_count": 12,
+  "recommended_fps": 0,
+  "loop": false,
+  "anchor": "center",
+  "files": [
+    "button_primary_idle.png",
+    "button_primary_hover.png",
+    "button_primary_pressed.png",
+    "button_primary_disabled.png",
+    "button_danger_idle.png",
+    "button_danger_hover.png",
+    "button_danger_pressed.png",
+    "button_danger_disabled.png",
+    "button_small_idle.png",
+    "button_small_hover.png",
+    "button_small_pressed.png",
+    "button_small_disabled.png"
+  ],
+  "items": [
+    {
+      "file": "button_primary_idle.png",
+      "size_px": {
+        "width": 256,
+        "height": 64
+      },
+      "state": "idle",
+      "button_type": "primary"
+    },
+    {
+      "file": "button_primary_hover.png",
+      "size_px": {
+        "width": 256,
+        "height": 64
+      },
+      "state": "hover",
+      "button_type": "primary"
+    },
+    {
+      "file": "button_primary_pressed.png",
+      "size_px": {
+        "width": 256,
+        "height": 64
+      },
+      "state": "pressed",
+      "button_type": "primary"
+    },
+    {
+      "file": "button_primary_disabled.png",
+      "size_px": {
+        "width": 256,
+        "height": 64
+      },
+      "state": "disabled",
+      "button_type": "primary"
+    },
+    {
+      "file": "button_danger_idle.png",
+      "size_px": {
+        "width": 256,
+        "height": 64
+      },
+      "state": "idle",
+      "button_type": "danger"
+    },
+    {
+      "file": "button_danger_hover.png",
+      "size_px": {
+        "width": 256,
+        "height": 64
+      },
+      "state": "hover",
+      "button_type": "danger"
+    },
+    {
+      "file": "button_danger_pressed.png",
+      "size_px": {
+        "width": 256,
+        "height": 64
+      },
+      "state": "pressed",
+      "button_type": "danger"
+    },
+    {
+      "file": "button_danger_disabled.png",
+      "size_px": {
+        "width": 256,
+        "height": 64
+      },
+      "state": "disabled",
+      "button_type": "danger"
+    },
+    {
+      "file": "button_small_idle.png",
+      "size_px": {
+        "width": 128,
+        "height": 48
+      },
+      "state": "idle",
+      "button_type": "small"
+    },
+    {
+      "file": "button_small_hover.png",
+      "size_px": {
+        "width": 128,
+        "height": 48
+      },
+      "state": "hover",
+      "button_type": "small"
+    },
+    {
+      "file": "button_small_pressed.png",
+      "size_px": {
+        "width": 128,
+        "height": 48
+      },
+      "state": "pressed",
+      "button_type": "small"
+    },
+    {
+      "file": "button_small_disabled.png",
+      "size_px": {
+        "width": 128,
+        "height": 48
+      },
+      "state": "disabled",
+      "button_type": "small"
+    }
+  ],
+  "usage": "Bases visuais de botões sem texto; o jogo renderiza rótulos por código."
+}

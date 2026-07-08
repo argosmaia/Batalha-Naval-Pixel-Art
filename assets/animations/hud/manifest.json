@@ -1,0 +1,329 @@
+{
+  "package": "hud",
+  "type": "asset_group",
+  "tile_size_px": 64,
+  "transparent_background": true,
+  "subfolders": {
+    "buttons": "buttons/manifest.json",
+    "icons": "icons/manifest.json",
+    "panels": "panels/manifest.json",
+    "turn_indicators": "turn_indicators/manifest.json",
+    "alerts": "alerts/manifest.json"
+  },
+  "assets": [
+    {
+      "asset": "buttons",
+      "type": "hud",
+      "frame_count": 12,
+      "recommended_fps": 0,
+      "loop": false,
+      "anchor": "center",
+      "files": [
+        "button_primary_idle.png",
+        "button_primary_hover.png",
+        "button_primary_pressed.png",
+        "button_primary_disabled.png",
+        "button_danger_idle.png",
+        "button_danger_hover.png",
+        "button_danger_pressed.png",
+        "button_danger_disabled.png",
+        "button_small_idle.png",
+        "button_small_hover.png",
+        "button_small_pressed.png",
+        "button_small_disabled.png"
+      ],
+      "items": [
+        {
+          "file": "button_primary_idle.png",
+          "size_px": {
+            "width": 256,
+            "height": 64
+          },
+          "state": "idle",
+          "button_type": "primary"
+        },
+        {
+          "file": "button_primary_hover.png",
+          "size_px": {
+            "width": 256,
+            "height": 64
+          },
+          "state": "hover",
+          "button_type": "primary"
+        },
+        {
+          "file": "button_primary_pressed.png",
+          "size_px": {
+            "width": 256,
+            "height": 64
+          },
+          "state": "pressed",
+          "button_type": "primary"
+        },
+        {
+          "file": "button_primary_disabled.png",
+          "size_px": {
+            "width": 256,
+            "height": 64
+          },
+          "state": "disabled",
+          "button_type": "primary"
+        },
+        {
+          "file": "button_danger_idle.png",
+          "size_px": {
+            "width": 256,
+            "height": 64
+          },
+          "state": "idle",
+          "button_type": "danger"
+        },
+        {
+          "file": "button_danger_hover.png",
+          "size_px": {
+            "width": 256,
+            "height": 64
+          },
+          "state": "hover",
+          "button_type": "danger"
+        },
+        {
+          "file": "button_danger_pressed.png",
+          "size_px": {
+            "width": 256,
+            "height": 64
+          },
+          "state": "pressed",
+          "button_type": "danger"
+        },
+        {
+          "file": "button_danger_disabled.png",
+          "size_px": {
+            "width": 256,
+            "height": 64
+          },
+          "state": "disabled",
+          "button_type": "danger"
+        },
+        {
+          "file": "button_small_idle.png",
+          "size_px": {
+            "width": 128,
+            "height": 48
+          },
+          "state": "idle",
+          "button_type": "small"
+        },
+        {
+          "file": "button_small_hover.png",
+          "size_px": {
+            "width": 128,
+            "height": 48
+          },
+          "state": "hover",
+          "button_type": "small"
+        },
+        {
+          "file": "button_small_pressed.png",
+          "size_px": {
+            "width": 128,
+            "height": 48
+          },
+          "state": "pressed",
+          "button_type": "small"
+        },
+        {
+          "file": "button_small_disabled.png",
+          "size_px": {
+            "width": 128,
+            "height": 48
+          },
+          "state": "disabled",
+          "button_type": "small"
+        }
+      ],
+      "usage": "Bases visuais de botões sem texto; o jogo renderiza rótulos por código."
+    },
+    {
+      "asset": "icons",
+      "type": "icon",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 14,
+      "recommended_fps": 0,
+      "loop": false,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "icon_attack.png",
+        "icon_radar.png",
+        "icon_bomb.png",
+        "icon_rotate.png",
+        "icon_confirm.png",
+        "icon_cancel.png",
+        "icon_ship.png",
+        "icon_water_miss.png",
+        "icon_hit.png",
+        "icon_destroyed.png",
+        "icon_turn.png",
+        "icon_timer.png",
+        "icon_team.png",
+        "icon_cpu.png"
+      ],
+      "usage": "Ícones básicos de HUD em pixel art naval, sem texto."
+    },
+    {
+      "asset": "panels",
+      "type": "hud",
+      "frame_count": 6,
+      "recommended_fps": 0,
+      "loop": false,
+      "anchor": "center",
+      "files": [
+        "panel_small.png",
+        "panel_medium.png",
+        "panel_large.png",
+        "panel_combat_log.png",
+        "panel_fleet_status.png",
+        "panel_player_status.png"
+      ],
+      "items": [
+        {
+          "file": "panel_small.png",
+          "size_px": {
+            "width": 256,
+            "height": 128
+          }
+        },
+        {
+          "file": "panel_medium.png",
+          "size_px": {
+            "width": 512,
+            "height": 256
+          }
+        },
+        {
+          "file": "panel_large.png",
+          "size_px": {
+            "width": 768,
+            "height": 512
+          }
+        },
+        {
+          "file": "panel_combat_log.png",
+          "size_px": {
+            "width": 512,
+            "height": 384
+          }
+        },
+        {
+          "file": "panel_fleet_status.png",
+          "size_px": {
+            "width": 384,
+            "height": 512
+          }
+        },
+        {
+          "file": "panel_player_status.png",
+          "size_px": {
+            "width": 384,
+            "height": 192
+          }
+        }
+      ],
+      "usage": "Painéis metálicos sem texto para o jogo preencher com informações via código."
+    },
+    {
+      "asset": "turn_indicators",
+      "type": "hud_animation",
+      "frame_size_px": {
+        "width": 256,
+        "height": 64
+      },
+      "frame_count": 24,
+      "recommended_fps": 12,
+      "loop": true,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 4,
+        "height": 1
+      },
+      "files": [
+        "turn_indicator_01.png",
+        "turn_indicator_02.png",
+        "turn_indicator_03.png",
+        "turn_indicator_04.png",
+        "turn_indicator_05.png",
+        "turn_indicator_06.png",
+        "turn_indicator_07.png",
+        "turn_indicator_08.png",
+        "turn_indicator_09.png",
+        "turn_indicator_10.png",
+        "turn_indicator_11.png",
+        "turn_indicator_12.png",
+        "turn_warning_red_01.png",
+        "turn_warning_red_02.png",
+        "turn_warning_red_03.png",
+        "turn_warning_red_04.png",
+        "turn_warning_red_05.png",
+        "turn_warning_red_06.png",
+        "turn_warning_red_07.png",
+        "turn_warning_red_08.png",
+        "turn_warning_red_09.png",
+        "turn_warning_red_10.png",
+        "turn_warning_red_11.png",
+        "turn_warning_red_12.png"
+      ],
+      "usage": "Indicadores animados de turno normal e alerta vermelho/laranja, sem texto."
+    },
+    {
+      "asset": "alerts",
+      "type": "hud_animation",
+      "frame_size_px": {
+        "width": 512,
+        "height": 128
+      },
+      "frame_count": 24,
+      "recommended_fps": 12,
+      "loop": false,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 8,
+        "height": 2
+      },
+      "files": [
+        "alert_success_01.png",
+        "alert_success_02.png",
+        "alert_success_03.png",
+        "alert_success_04.png",
+        "alert_success_05.png",
+        "alert_success_06.png",
+        "alert_success_07.png",
+        "alert_success_08.png",
+        "alert_warning_01.png",
+        "alert_warning_02.png",
+        "alert_warning_03.png",
+        "alert_warning_04.png",
+        "alert_warning_05.png",
+        "alert_warning_06.png",
+        "alert_warning_07.png",
+        "alert_warning_08.png",
+        "alert_danger_01.png",
+        "alert_danger_02.png",
+        "alert_danger_03.png",
+        "alert_danger_04.png",
+        "alert_danger_05.png",
+        "alert_danger_06.png",
+        "alert_danger_07.png",
+        "alert_danger_08.png"
+      ],
+      "usage": "Banners animados sem texto para sucesso, aviso e perigo; o texto é renderizado pelo jogo."
+    }
+  ],
+  "usage": "Grupo de assets 'hud' do pacote complementar de Batalha Naval."
+}

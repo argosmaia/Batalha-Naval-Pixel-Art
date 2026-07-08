@@ -1,0 +1,149 @@
+{
+  "asset": "map_water_animation",
+  "description": "Sequência de água oceânica animada para mapa 10x10, com grid tático fixo e água movendo por baixo.",
+  "frame_count": 24,
+  "recommended_fps": 24,
+  "loop": true,
+  "spritesheet": false,
+  "size_px": [
+    896,
+    896
+  ],
+  "grid": {
+    "columns": 10,
+    "rows": 10,
+    "cell_size_px": 64,
+    "origin_px": [
+      128,
+      128
+    ],
+    "area_px": [
+      640,
+      640
+    ],
+    "grid_is_fixed": true,
+    "water_moves_under_grid": true
+  },
+  "frames": [
+    {
+      "index": 0,
+      "file": "map_water_anim_00.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 1,
+      "file": "map_water_anim_01.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 2,
+      "file": "map_water_anim_02.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 3,
+      "file": "map_water_anim_03.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 4,
+      "file": "map_water_anim_04.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 5,
+      "file": "map_water_anim_05.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 6,
+      "file": "map_water_anim_06.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 7,
+      "file": "map_water_anim_07.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 8,
+      "file": "map_water_anim_08.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 9,
+      "file": "map_water_anim_09.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 10,
+      "file": "map_water_anim_10.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 11,
+      "file": "map_water_anim_11.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 12,
+      "file": "map_water_anim_12.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 13,
+      "file": "map_water_anim_13.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 14,
+      "file": "map_water_anim_14.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 15,
+      "file": "map_water_anim_15.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 16,
+      "file": "map_water_anim_16.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 17,
+      "file": "map_water_anim_17.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 18,
+      "file": "map_water_anim_18.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 19,
+      "file": "map_water_anim_19.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 20,
+      "file": "map_water_anim_20.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 21,
+      "file": "map_water_anim_21.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 22,
+      "file": "map_water_anim_22.png",
+      "duration_ms": 41.667
+    },
+    {
+      "index": 23,
+      "file": "map_water_anim_23.png",
+      "duration_ms": 41.667
+    }
+  ]
+}

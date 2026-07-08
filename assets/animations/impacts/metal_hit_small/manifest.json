@@ -1,0 +1,31 @@
+{
+  "asset": "metal_hit_small",
+  "type": "animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 12,
+  "recommended_fps": 24,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "metal_hit_small_01.png",
+    "metal_hit_small_02.png",
+    "metal_hit_small_03.png",
+    "metal_hit_small_04.png",
+    "metal_hit_small_05.png",
+    "metal_hit_small_06.png",
+    "metal_hit_small_07.png",
+    "metal_hit_small_08.png",
+    "metal_hit_small_09.png",
+    "metal_hit_small_10.png",
+    "metal_hit_small_11.png",
+    "metal_hit_small_12.png"
+  ],
+  "usage": "Pequeno impacto metálico sobre seção de navio."
+}

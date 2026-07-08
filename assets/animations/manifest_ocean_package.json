@@ -1,0 +1,102 @@
+{
+  "project": "Batalha Naval em Rust",
+  "package": "water_and_ocean_map_assets",
+  "version": "1.0.0",
+  "generated_assets": {
+    "maps_classic": "assets/maps/classic/manifest_classic_map.json",
+    "maps_team_2v2": "assets/maps/team_2v2/manifest_2v2_map.json",
+    "water_tiles": "assets/water/tiles/manifest_water_tiles.json",
+    "water_animation": "assets/water/animation/manifest_water_animation.json",
+    "parallax_ocean": "assets/water/parallax/manifest_parallax_ocean.json",
+    "water_reveal": "assets/water/reveal/manifest_water_reveal.json"
+  },
+  "global_grid": {
+    "cell_size_px": 64,
+    "classic_grid": {
+      "columns": 10,
+      "rows": 10,
+      "origin_px": [
+        128,
+        128
+      ],
+      "map_size_px": [
+        896,
+        896
+      ]
+    },
+    "team_2v2_grid": {
+      "columns": 20,
+      "rows": 20,
+      "origin_px": [
+        128,
+        128
+      ],
+      "map_size_px": [
+        1536,
+        1536
+      ]
+    }
+  },
+  "render_order": [
+    {
+      "order": 0,
+      "id": "ocean_depth_background"
+    },
+    {
+      "order": 1,
+      "id": "ocean_mid_currents"
+    },
+    {
+      "order": 2,
+      "id": "ocean_surface_highlights"
+    },
+    {
+      "order": 3,
+      "id": "water_animation"
+    },
+    {
+      "order": 4,
+      "id": "map_base_details"
+    },
+    {
+      "order": 5,
+      "id": "ships_hidden_or_visible"
+    },
+    {
+      "order": 6,
+      "id": "hit_miss_markers"
+    },
+    {
+      "order": 7,
+      "id": "explosions_radar_effects"
+    },
+    {
+      "order": 8,
+      "id": "tactical_grid"
+    },
+    {
+      "order": 9,
+      "id": "fog_reveal_mask"
+    },
+    {
+      "order": 10,
+      "id": "coordinate_labels_drawn_by_rust"
+    },
+    {
+      "order": 11,
+      "id": "hud"
+    }
+  ],
+  "engine_notes": [
+    "O mapa base é apenas cenário.",
+    "A grade é uma camada separada.",
+    "As letras A-J e números 1-10 são desenhados pelo jogo.",
+    "A água animada roda abaixo dos navios.",
+    "O parallax move apenas camadas de água, névoa e brilho.",
+    "A grade nunca se move.",
+    "Os navios ficam acima da água e abaixo dos efeitos de tiro/explosão.",
+    "A névoa/máscara de descoberta fica acima da água e dos navios escondidos.",
+    "Sprites de navios só aparecem quando a lógica permitir.",
+    "O manifest manda no tamanho da célula, origem da grade, FPS e ordem de renderização."
+  ]
+}

@@ -1,0 +1,1373 @@
+{
+  "asset": "map_classic_base",
+  "display_name": "Batalha Naval - mapa clássico 10x10",
+  "version": "1.0.0",
+  "generated_at": "2026-07-08T17:13:48.475448+00:00",
+  "format": "PNG",
+  "style": {
+    "type": "pixel_art",
+    "perspective": "top_down",
+    "theme": "retro_64_bit_tactical_naval",
+    "constraints": [
+      "Sem navios",
+      "Sem tiros",
+      "Sem explosões",
+      "Sem fumaça",
+      "Sem radar",
+      "Sem interface externa",
+      "Sem texto dentro da imagem principal"
+    ],
+    "notes": [
+      "Espaços superior e esquerdo reservados para coordenadas desenhadas por código.",
+      "Água procedural com variação individual por célula.",
+      "Grade tática integrada ao visual naval."
+    ]
+  },
+  "canvas": {
+    "width_px": 896,
+    "height_px": 896,
+    "transparent_outside_frame": true
+  },
+  "grid": {
+    "columns": 10,
+    "rows": 10,
+    "column_labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "row_labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "origin_px": {
+      "x": 160,
+      "y": 160
+    },
+    "cell_size_px": {
+      "w": 64,
+      "h": 64
+    },
+    "grid_size_px": {
+      "w": 640,
+      "h": 640
+    },
+    "rect_px": {
+      "x": 160,
+      "y": 160,
+      "w": 640,
+      "h": 640
+    },
+    "coordinate_reserved_areas_px": {
+      "top_for_A_J": {
+        "x": 160,
+        "y": 96,
+        "w": 640,
+        "h": 64
+      },
+      "left_for_1_10": {
+        "x": 96,
+        "y": 160,
+        "w": 64,
+        "h": 640
+      },
+      "corner_empty": {
+        "x": 96,
+        "y": 96,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "pixel_formula": {
+      "col_index": "A=0, B=1, ..., J=9",
+      "row_index": "1=0, 2=1, ..., 10=9",
+      "cell_top_left_x": "160 + col_index * 64",
+      "cell_top_left_y": "160 + row_index * 64",
+      "cell_center_x": "cell_top_left_x + 32",
+      "cell_center_y": "cell_top_left_y + 32"
+    }
+  },
+  "files": {
+    "base": "map_classic_base.png",
+    "layers": {
+      "water_full": "layers/map_classic_water_full_layer.png",
+      "water_grid_static_640x640": "layers/map_classic_water_grid_640x640.png",
+      "grid_overlay": "layers/map_classic_grid_overlay.png",
+      "frame_and_margins": "layers/map_classic_frame_and_margins.png",
+      "depth_mask_640x640": "layers/map_classic_depth_mask_640x640.png",
+      "cell_selection_overlay": "layers/cell_selection_overlay_64x64.png"
+    },
+    "tiles": [
+      {
+        "coord": "A1",
+        "row": 0,
+        "col": 0,
+        "file": "tiles/water_A01.png",
+        "pixel_rect_on_canvas": {
+          "x": 160,
+          "y": 160,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "B1",
+        "row": 0,
+        "col": 1,
+        "file": "tiles/water_B01.png",
+        "pixel_rect_on_canvas": {
+          "x": 224,
+          "y": 160,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "C1",
+        "row": 0,
+        "col": 2,
+        "file": "tiles/water_C01.png",
+        "pixel_rect_on_canvas": {
+          "x": 288,
+          "y": 160,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "D1",
+        "row": 0,
+        "col": 3,
+        "file": "tiles/water_D01.png",
+        "pixel_rect_on_canvas": {
+          "x": 352,
+          "y": 160,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "E1",
+        "row": 0,
+        "col": 4,
+        "file": "tiles/water_E01.png",
+        "pixel_rect_on_canvas": {
+          "x": 416,
+          "y": 160,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "F1",
+        "row": 0,
+        "col": 5,
+        "file": "tiles/water_F01.png",
+        "pixel_rect_on_canvas": {
+          "x": 480,
+          "y": 160,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "G1",
+        "row": 0,
+        "col": 6,
+        "file": "tiles/water_G01.png",
+        "pixel_rect_on_canvas": {
+          "x": 544,
+          "y": 160,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "H1",
+        "row": 0,
+        "col": 7,
+        "file": "tiles/water_H01.png",
+        "pixel_rect_on_canvas": {
+          "x": 608,
+          "y": 160,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "I1",
+        "row": 0,
+        "col": 8,
+        "file": "tiles/water_I01.png",
+        "pixel_rect_on_canvas": {
+          "x": 672,
+          "y": 160,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "J1",
+        "row": 0,
+        "col": 9,
+        "file": "tiles/water_J01.png",
+        "pixel_rect_on_canvas": {
+          "x": 736,
+          "y": 160,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "A2",
+        "row": 1,
+        "col": 0,
+        "file": "tiles/water_A02.png",
+        "pixel_rect_on_canvas": {
+          "x": 160,
+          "y": 224,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "B2",
+        "row": 1,
+        "col": 1,
+        "file": "tiles/water_B02.png",
+        "pixel_rect_on_canvas": {
+          "x": 224,
+          "y": 224,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "C2",
+        "row": 1,
+        "col": 2,
+        "file": "tiles/water_C02.png",
+        "pixel_rect_on_canvas": {
+          "x": 288,
+          "y": 224,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "D2",
+        "row": 1,
+        "col": 3,
+        "file": "tiles/water_D02.png",
+        "pixel_rect_on_canvas": {
+          "x": 352,
+          "y": 224,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "E2",
+        "row": 1,
+        "col": 4,
+        "file": "tiles/water_E02.png",
+        "pixel_rect_on_canvas": {
+          "x": 416,
+          "y": 224,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "F2",
+        "row": 1,
+        "col": 5,
+        "file": "tiles/water_F02.png",
+        "pixel_rect_on_canvas": {
+          "x": 480,
+          "y": 224,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "G2",
+        "row": 1,
+        "col": 6,
+        "file": "tiles/water_G02.png",
+        "pixel_rect_on_canvas": {
+          "x": 544,
+          "y": 224,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "H2",
+        "row": 1,
+        "col": 7,
+        "file": "tiles/water_H02.png",
+        "pixel_rect_on_canvas": {
+          "x": 608,
+          "y": 224,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "I2",
+        "row": 1,
+        "col": 8,
+        "file": "tiles/water_I02.png",
+        "pixel_rect_on_canvas": {
+          "x": 672,
+          "y": 224,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "J2",
+        "row": 1,
+        "col": 9,
+        "file": "tiles/water_J02.png",
+        "pixel_rect_on_canvas": {
+          "x": 736,
+          "y": 224,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "A3",
+        "row": 2,
+        "col": 0,
+        "file": "tiles/water_A03.png",
+        "pixel_rect_on_canvas": {
+          "x": 160,
+          "y": 288,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "B3",
+        "row": 2,
+        "col": 1,
+        "file": "tiles/water_B03.png",
+        "pixel_rect_on_canvas": {
+          "x": 224,
+          "y": 288,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "C3",
+        "row": 2,
+        "col": 2,
+        "file": "tiles/water_C03.png",
+        "pixel_rect_on_canvas": {
+          "x": 288,
+          "y": 288,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "D3",
+        "row": 2,
+        "col": 3,
+        "file": "tiles/water_D03.png",
+        "pixel_rect_on_canvas": {
+          "x": 352,
+          "y": 288,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "E3",
+        "row": 2,
+        "col": 4,
+        "file": "tiles/water_E03.png",
+        "pixel_rect_on_canvas": {
+          "x": 416,
+          "y": 288,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "F3",
+        "row": 2,
+        "col": 5,
+        "file": "tiles/water_F03.png",
+        "pixel_rect_on_canvas": {
+          "x": 480,
+          "y": 288,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "G3",
+        "row": 2,
+        "col": 6,
+        "file": "tiles/water_G03.png",
+        "pixel_rect_on_canvas": {
+          "x": 544,
+          "y": 288,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "H3",
+        "row": 2,
+        "col": 7,
+        "file": "tiles/water_H03.png",
+        "pixel_rect_on_canvas": {
+          "x": 608,
+          "y": 288,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "I3",
+        "row": 2,
+        "col": 8,
+        "file": "tiles/water_I03.png",
+        "pixel_rect_on_canvas": {
+          "x": 672,
+          "y": 288,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "J3",
+        "row": 2,
+        "col": 9,
+        "file": "tiles/water_J03.png",
+        "pixel_rect_on_canvas": {
+          "x": 736,
+          "y": 288,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "A4",
+        "row": 3,
+        "col": 0,
+        "file": "tiles/water_A04.png",
+        "pixel_rect_on_canvas": {
+          "x": 160,
+          "y": 352,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "B4",
+        "row": 3,
+        "col": 1,
+        "file": "tiles/water_B04.png",
+        "pixel_rect_on_canvas": {
+          "x": 224,
+          "y": 352,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "C4",
+        "row": 3,
+        "col": 2,
+        "file": "tiles/water_C04.png",
+        "pixel_rect_on_canvas": {
+          "x": 288,
+          "y": 352,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "D4",
+        "row": 3,
+        "col": 3,
+        "file": "tiles/water_D04.png",
+        "pixel_rect_on_canvas": {
+          "x": 352,
+          "y": 352,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "E4",
+        "row": 3,
+        "col": 4,
+        "file": "tiles/water_E04.png",
+        "pixel_rect_on_canvas": {
+          "x": 416,
+          "y": 352,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "F4",
+        "row": 3,
+        "col": 5,
+        "file": "tiles/water_F04.png",
+        "pixel_rect_on_canvas": {
+          "x": 480,
+          "y": 352,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "G4",
+        "row": 3,
+        "col": 6,
+        "file": "tiles/water_G04.png",
+        "pixel_rect_on_canvas": {
+          "x": 544,
+          "y": 352,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "H4",
+        "row": 3,
+        "col": 7,
+        "file": "tiles/water_H04.png",
+        "pixel_rect_on_canvas": {
+          "x": 608,
+          "y": 352,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "I4",
+        "row": 3,
+        "col": 8,
+        "file": "tiles/water_I04.png",
+        "pixel_rect_on_canvas": {
+          "x": 672,
+          "y": 352,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "J4",
+        "row": 3,
+        "col": 9,
+        "file": "tiles/water_J04.png",
+        "pixel_rect_on_canvas": {
+          "x": 736,
+          "y": 352,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "A5",
+        "row": 4,
+        "col": 0,
+        "file": "tiles/water_A05.png",
+        "pixel_rect_on_canvas": {
+          "x": 160,
+          "y": 416,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "B5",
+        "row": 4,
+        "col": 1,
+        "file": "tiles/water_B05.png",
+        "pixel_rect_on_canvas": {
+          "x": 224,
+          "y": 416,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "C5",
+        "row": 4,
+        "col": 2,
+        "file": "tiles/water_C05.png",
+        "pixel_rect_on_canvas": {
+          "x": 288,
+          "y": 416,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "D5",
+        "row": 4,
+        "col": 3,
+        "file": "tiles/water_D05.png",
+        "pixel_rect_on_canvas": {
+          "x": 352,
+          "y": 416,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "E5",
+        "row": 4,
+        "col": 4,
+        "file": "tiles/water_E05.png",
+        "pixel_rect_on_canvas": {
+          "x": 416,
+          "y": 416,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "F5",
+        "row": 4,
+        "col": 5,
+        "file": "tiles/water_F05.png",
+        "pixel_rect_on_canvas": {
+          "x": 480,
+          "y": 416,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "G5",
+        "row": 4,
+        "col": 6,
+        "file": "tiles/water_G05.png",
+        "pixel_rect_on_canvas": {
+          "x": 544,
+          "y": 416,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "H5",
+        "row": 4,
+        "col": 7,
+        "file": "tiles/water_H05.png",
+        "pixel_rect_on_canvas": {
+          "x": 608,
+          "y": 416,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "I5",
+        "row": 4,
+        "col": 8,
+        "file": "tiles/water_I05.png",
+        "pixel_rect_on_canvas": {
+          "x": 672,
+          "y": 416,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "J5",
+        "row": 4,
+        "col": 9,
+        "file": "tiles/water_J05.png",
+        "pixel_rect_on_canvas": {
+          "x": 736,
+          "y": 416,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "A6",
+        "row": 5,
+        "col": 0,
+        "file": "tiles/water_A06.png",
+        "pixel_rect_on_canvas": {
+          "x": 160,
+          "y": 480,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "B6",
+        "row": 5,
+        "col": 1,
+        "file": "tiles/water_B06.png",
+        "pixel_rect_on_canvas": {
+          "x": 224,
+          "y": 480,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "C6",
+        "row": 5,
+        "col": 2,
+        "file": "tiles/water_C06.png",
+        "pixel_rect_on_canvas": {
+          "x": 288,
+          "y": 480,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "D6",
+        "row": 5,
+        "col": 3,
+        "file": "tiles/water_D06.png",
+        "pixel_rect_on_canvas": {
+          "x": 352,
+          "y": 480,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "E6",
+        "row": 5,
+        "col": 4,
+        "file": "tiles/water_E06.png",
+        "pixel_rect_on_canvas": {
+          "x": 416,
+          "y": 480,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "F6",
+        "row": 5,
+        "col": 5,
+        "file": "tiles/water_F06.png",
+        "pixel_rect_on_canvas": {
+          "x": 480,
+          "y": 480,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "G6",
+        "row": 5,
+        "col": 6,
+        "file": "tiles/water_G06.png",
+        "pixel_rect_on_canvas": {
+          "x": 544,
+          "y": 480,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "H6",
+        "row": 5,
+        "col": 7,
+        "file": "tiles/water_H06.png",
+        "pixel_rect_on_canvas": {
+          "x": 608,
+          "y": 480,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "I6",
+        "row": 5,
+        "col": 8,
+        "file": "tiles/water_I06.png",
+        "pixel_rect_on_canvas": {
+          "x": 672,
+          "y": 480,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "J6",
+        "row": 5,
+        "col": 9,
+        "file": "tiles/water_J06.png",
+        "pixel_rect_on_canvas": {
+          "x": 736,
+          "y": 480,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "A7",
+        "row": 6,
+        "col": 0,
+        "file": "tiles/water_A07.png",
+        "pixel_rect_on_canvas": {
+          "x": 160,
+          "y": 544,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "B7",
+        "row": 6,
+        "col": 1,
+        "file": "tiles/water_B07.png",
+        "pixel_rect_on_canvas": {
+          "x": 224,
+          "y": 544,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "C7",
+        "row": 6,
+        "col": 2,
+        "file": "tiles/water_C07.png",
+        "pixel_rect_on_canvas": {
+          "x": 288,
+          "y": 544,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "D7",
+        "row": 6,
+        "col": 3,
+        "file": "tiles/water_D07.png",
+        "pixel_rect_on_canvas": {
+          "x": 352,
+          "y": 544,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "E7",
+        "row": 6,
+        "col": 4,
+        "file": "tiles/water_E07.png",
+        "pixel_rect_on_canvas": {
+          "x": 416,
+          "y": 544,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "F7",
+        "row": 6,
+        "col": 5,
+        "file": "tiles/water_F07.png",
+        "pixel_rect_on_canvas": {
+          "x": 480,
+          "y": 544,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "G7",
+        "row": 6,
+        "col": 6,
+        "file": "tiles/water_G07.png",
+        "pixel_rect_on_canvas": {
+          "x": 544,
+          "y": 544,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "H7",
+        "row": 6,
+        "col": 7,
+        "file": "tiles/water_H07.png",
+        "pixel_rect_on_canvas": {
+          "x": 608,
+          "y": 544,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "I7",
+        "row": 6,
+        "col": 8,
+        "file": "tiles/water_I07.png",
+        "pixel_rect_on_canvas": {
+          "x": 672,
+          "y": 544,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "J7",
+        "row": 6,
+        "col": 9,
+        "file": "tiles/water_J07.png",
+        "pixel_rect_on_canvas": {
+          "x": 736,
+          "y": 544,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "A8",
+        "row": 7,
+        "col": 0,
+        "file": "tiles/water_A08.png",
+        "pixel_rect_on_canvas": {
+          "x": 160,
+          "y": 608,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "B8",
+        "row": 7,
+        "col": 1,
+        "file": "tiles/water_B08.png",
+        "pixel_rect_on_canvas": {
+          "x": 224,
+          "y": 608,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "C8",
+        "row": 7,
+        "col": 2,
+        "file": "tiles/water_C08.png",
+        "pixel_rect_on_canvas": {
+          "x": 288,
+          "y": 608,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "D8",
+        "row": 7,
+        "col": 3,
+        "file": "tiles/water_D08.png",
+        "pixel_rect_on_canvas": {
+          "x": 352,
+          "y": 608,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "E8",
+        "row": 7,
+        "col": 4,
+        "file": "tiles/water_E08.png",
+        "pixel_rect_on_canvas": {
+          "x": 416,
+          "y": 608,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "F8",
+        "row": 7,
+        "col": 5,
+        "file": "tiles/water_F08.png",
+        "pixel_rect_on_canvas": {
+          "x": 480,
+          "y": 608,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "G8",
+        "row": 7,
+        "col": 6,
+        "file": "tiles/water_G08.png",
+        "pixel_rect_on_canvas": {
+          "x": 544,
+          "y": 608,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "H8",
+        "row": 7,
+        "col": 7,
+        "file": "tiles/water_H08.png",
+        "pixel_rect_on_canvas": {
+          "x": 608,
+          "y": 608,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "I8",
+        "row": 7,
+        "col": 8,
+        "file": "tiles/water_I08.png",
+        "pixel_rect_on_canvas": {
+          "x": 672,
+          "y": 608,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "J8",
+        "row": 7,
+        "col": 9,
+        "file": "tiles/water_J08.png",
+        "pixel_rect_on_canvas": {
+          "x": 736,
+          "y": 608,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "A9",
+        "row": 8,
+        "col": 0,
+        "file": "tiles/water_A09.png",
+        "pixel_rect_on_canvas": {
+          "x": 160,
+          "y": 672,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "B9",
+        "row": 8,
+        "col": 1,
+        "file": "tiles/water_B09.png",
+        "pixel_rect_on_canvas": {
+          "x": 224,
+          "y": 672,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "C9",
+        "row": 8,
+        "col": 2,
+        "file": "tiles/water_C09.png",
+        "pixel_rect_on_canvas": {
+          "x": 288,
+          "y": 672,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "D9",
+        "row": 8,
+        "col": 3,
+        "file": "tiles/water_D09.png",
+        "pixel_rect_on_canvas": {
+          "x": 352,
+          "y": 672,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "E9",
+        "row": 8,
+        "col": 4,
+        "file": "tiles/water_E09.png",
+        "pixel_rect_on_canvas": {
+          "x": 416,
+          "y": 672,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "F9",
+        "row": 8,
+        "col": 5,
+        "file": "tiles/water_F09.png",
+        "pixel_rect_on_canvas": {
+          "x": 480,
+          "y": 672,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "G9",
+        "row": 8,
+        "col": 6,
+        "file": "tiles/water_G09.png",
+        "pixel_rect_on_canvas": {
+          "x": 544,
+          "y": 672,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "H9",
+        "row": 8,
+        "col": 7,
+        "file": "tiles/water_H09.png",
+        "pixel_rect_on_canvas": {
+          "x": 608,
+          "y": 672,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "I9",
+        "row": 8,
+        "col": 8,
+        "file": "tiles/water_I09.png",
+        "pixel_rect_on_canvas": {
+          "x": 672,
+          "y": 672,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "J9",
+        "row": 8,
+        "col": 9,
+        "file": "tiles/water_J09.png",
+        "pixel_rect_on_canvas": {
+          "x": 736,
+          "y": 672,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "A10",
+        "row": 9,
+        "col": 0,
+        "file": "tiles/water_A10.png",
+        "pixel_rect_on_canvas": {
+          "x": 160,
+          "y": 736,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "B10",
+        "row": 9,
+        "col": 1,
+        "file": "tiles/water_B10.png",
+        "pixel_rect_on_canvas": {
+          "x": 224,
+          "y": 736,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "C10",
+        "row": 9,
+        "col": 2,
+        "file": "tiles/water_C10.png",
+        "pixel_rect_on_canvas": {
+          "x": 288,
+          "y": 736,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "D10",
+        "row": 9,
+        "col": 3,
+        "file": "tiles/water_D10.png",
+        "pixel_rect_on_canvas": {
+          "x": 352,
+          "y": 736,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "E10",
+        "row": 9,
+        "col": 4,
+        "file": "tiles/water_E10.png",
+        "pixel_rect_on_canvas": {
+          "x": 416,
+          "y": 736,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "F10",
+        "row": 9,
+        "col": 5,
+        "file": "tiles/water_F10.png",
+        "pixel_rect_on_canvas": {
+          "x": 480,
+          "y": 736,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "G10",
+        "row": 9,
+        "col": 6,
+        "file": "tiles/water_G10.png",
+        "pixel_rect_on_canvas": {
+          "x": 544,
+          "y": 736,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "H10",
+        "row": 9,
+        "col": 7,
+        "file": "tiles/water_H10.png",
+        "pixel_rect_on_canvas": {
+          "x": 608,
+          "y": 736,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "I10",
+        "row": 9,
+        "col": 8,
+        "file": "tiles/water_I10.png",
+        "pixel_rect_on_canvas": {
+          "x": 672,
+          "y": 736,
+          "w": 64,
+          "h": 64
+        }
+      },
+      {
+        "coord": "J10",
+        "row": 9,
+        "col": 9,
+        "file": "tiles/water_J10.png",
+        "pixel_rect_on_canvas": {
+          "x": 736,
+          "y": 736,
+          "w": 64,
+          "h": 64
+        }
+      }
+    ]
+  },
+  "animations": {
+    "water_idle_complete_map": {
+      "folder": "animations",
+      "frames": [
+        "animations/map_classic_idle_00.png",
+        "animations/map_classic_idle_01.png",
+        "animations/map_classic_idle_02.png",
+        "animations/map_classic_idle_03.png",
+        "animations/map_classic_idle_04.png",
+        "animations/map_classic_idle_05.png",
+        "animations/map_classic_idle_06.png",
+        "animations/map_classic_idle_07.png"
+      ],
+      "frame_count": 8,
+      "fps": 12,
+      "loop": true,
+      "draws_complete_map": true
+    },
+    "water_grid_only": {
+      "folder": "layers",
+      "frames": [
+        "layers/map_classic_water_grid_frame_00.png",
+        "layers/map_classic_water_grid_frame_01.png",
+        "layers/map_classic_water_grid_frame_02.png",
+        "layers/map_classic_water_grid_frame_03.png",
+        "layers/map_classic_water_grid_frame_04.png",
+        "layers/map_classic_water_grid_frame_05.png",
+        "layers/map_classic_water_grid_frame_06.png",
+        "layers/map_classic_water_grid_frame_07.png"
+      ],
+      "frame_count": 8,
+      "fps": 12,
+      "loop": true,
+      "draws_only_grid_area_640x640": true
+    }
+  },
+  "rust_interpreter_instructions": {
+    "draw_order_static": [
+      "map_classic_base.png",
+      "ships_and_effects_from_game_code",
+      "optional_cell_selection_overlay_64x64"
+    ],
+    "draw_order_layered_animated": [
+      "layers/map_classic_frame_and_margins.png as background",
+      "layers/map_classic_water_grid_frame_XX.png at (160,160)",
+      "layers/map_classic_grid_overlay.png at (0,0)",
+      "ships/bombs/radar/effects at cell coordinates",
+      "draw A-J and 1-10 in reserved coordinate bands by game code"
+    ],
+    "sprite_placement": {
+      "one_cell_sprite": "draw at cell top-left or centered inside the 64x64 cell according to sprite anchor",
+      "horizontal_ship": "x = 160 + col*64; y = 160 + row*64; width = ship_cells*64; height = 64",
+      "vertical_ship": "x = 160 + col*64; y = 160 + row*64; width = 64; height = ship_cells*64"
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "package": "coordinates",
+  "type": "asset_group",
+  "tile_size_px": 64,
+  "transparent_background": true,
+  "subfolders": {
+    "letters": "letters/manifest.json",
+    "numbers": "numbers/manifest.json",
+    "markers": "markers/manifest.json"
+  },
+  "assets": [
+    {
+      "asset": "coordinate_letters",
+      "type": "coordinate",
+      "frame_size_px": {
+        "width": 32,
+        "height": 32
+      },
+      "frame_count": 20,
+      "recommended_fps": 0,
+      "loop": false,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "coord_A.png",
+        "coord_B.png",
+        "coord_C.png",
+        "coord_D.png",
+        "coord_E.png",
+        "coord_F.png",
+        "coord_G.png",
+        "coord_H.png",
+        "coord_I.png",
+        "coord_J.png",
+        "coord_K.png",
+        "coord_L.png",
+        "coord_M.png",
+        "coord_N.png",
+        "coord_O.png",
+        "coord_P.png",
+        "coord_Q.png",
+        "coord_R.png",
+        "coord_S.png",
+        "coord_T.png"
+      ],
+      "usage": "Sprites opcionais de letras A-T para coordenadas do tabuleiro."
+    },
+    {
+      "asset": "coordinate_numbers",
+      "type": "coordinate",
+      "frame_size_px": {
+        "width": 32,
+        "height": 32
+      },
+      "frame_count": 20,
+      "recommended_fps": 0,
+      "loop": false,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "coord_1.png",
+        "coord_2.png",
+        "coord_3.png",
+        "coord_4.png",
+        "coord_5.png",
+        "coord_6.png",
+        "coord_7.png",
+        "coord_8.png",
+        "coord_9.png",
+        "coord_10.png",
+        "coord_11.png",
+        "coord_12.png",
+        "coord_13.png",
+        "coord_14.png",
+        "coord_15.png",
+        "coord_16.png",
+        "coord_17.png",
+        "coord_18.png",
+        "coord_19.png",
+        "coord_20.png"
+      ],
+      "usage": "Sprites opcionais de números 1-20 para coordenadas do tabuleiro."
+    },
+    {
+      "asset": "coordinate_markers",
+      "type": "overlay",
+      "frame_size_px": {
+        "width": 64,
+        "height": 64
+      },
+      "frame_count": 4,
+      "recommended_fps": 0,
+      "loop": false,
+      "anchor": "center",
+      "grid_size_cells": {
+        "width": 1,
+        "height": 1
+      },
+      "files": [
+        "row_highlight.png",
+        "column_highlight.png",
+        "coordinate_corner.png",
+        "grid_axis_marker.png"
+      ],
+      "usage": "Marcadores translúcidos para linha, coluna e eixo de coordenadas selecionados."
+    }
+  ],
+  "usage": "Grupo de assets 'coordinates' do pacote complementar de Batalha Naval."
+}

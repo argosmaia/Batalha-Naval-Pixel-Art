@@ -1,0 +1,27 @@
+{
+  "asset": "drag_anchor",
+  "type": "animation",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 8,
+  "recommended_fps": 12,
+  "loop": true,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "drag_anchor_01.png",
+    "drag_anchor_02.png",
+    "drag_anchor_03.png",
+    "drag_anchor_04.png",
+    "drag_anchor_05.png",
+    "drag_anchor_06.png",
+    "drag_anchor_07.png",
+    "drag_anchor_08.png"
+  ],
+  "usage": "Indicador de arrastar navio durante posicionamento."
+}

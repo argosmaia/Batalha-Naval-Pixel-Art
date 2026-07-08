@@ -1,0 +1,27 @@
+{
+  "asset": "ship_ghost_cell",
+  "type": "overlay",
+  "frame_size_px": {
+    "width": 64,
+    "height": 64
+  },
+  "frame_count": 8,
+  "recommended_fps": 0,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 1,
+    "height": 1
+  },
+  "files": [
+    "ship_ghost_cell_01.png",
+    "ship_ghost_cell_02.png",
+    "ship_ghost_cell_03.png",
+    "ship_ghost_cell_04.png",
+    "ship_ghost_cell_05.png",
+    "ship_ghost_cell_06.png",
+    "ship_ghost_cell_07.png",
+    "ship_ghost_cell_08.png"
+  ],
+  "usage": "Célula fantasma reutilizável para pré-visualização de navio durante posicionamento."
+}

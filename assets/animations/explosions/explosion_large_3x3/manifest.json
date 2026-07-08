@@ -1,0 +1,49 @@
+{
+  "asset": "explosion_large_3x3",
+  "type": "animation",
+  "frame_size_px": {
+    "width": 192,
+    "height": 192
+  },
+  "frame_count": 30,
+  "recommended_fps": 24,
+  "loop": false,
+  "anchor": "center",
+  "grid_size_cells": {
+    "width": 3,
+    "height": 3
+  },
+  "files": [
+    "explosion_large_3x3_01.png",
+    "explosion_large_3x3_02.png",
+    "explosion_large_3x3_03.png",
+    "explosion_large_3x3_04.png",
+    "explosion_large_3x3_05.png",
+    "explosion_large_3x3_06.png",
+    "explosion_large_3x3_07.png",
+    "explosion_large_3x3_08.png",
+    "explosion_large_3x3_09.png",
+    "explosion_large_3x3_10.png",
+    "explosion_large_3x3_11.png",
+    "explosion_large_3x3_12.png",
+    "explosion_large_3x3_13.png",
+    "explosion_large_3x3_14.png",
+    "explosion_large_3x3_15.png",
+    "explosion_large_3x3_16.png",
+    "explosion_large_3x3_17.png",
+    "explosion_large_3x3_18.png",
+    "explosion_large_3x3_19.png",
+    "explosion_large_3x3_20.png",
+    "explosion_large_3x3_21.png",
+    "explosion_large_3x3_22.png",
+    "explosion_large_3x3_23.png",
+    "explosion_large_3x3_24.png",
+    "explosion_large_3x3_25.png",
+    "explosion_large_3x3_26.png",
+    "explosion_large_3x3_27.png",
+    "explosion_large_3x3_28.png",
+    "explosion_large_3x3_29.png",
+    "explosion_large_3x3_30.png"
+  ],
+  "usage": "Explosão grande em 3x3 células com fogo, fumaça, onda de choque e fragmentos."
+}
